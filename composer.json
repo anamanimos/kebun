@@ -1,0 +1,15 @@
+{
+	"description": "TaniSync - Aplikasi Pencatatan Pekerja Tani Harian",
+	"name": "tanisync/app",
+	"type": "project",
+	"license": "MIT",
+	"require": {
+		"php": ">=7.4",
+		"phpoffice/phpspreadsheet": "^4.1",
+		"vlucas/phpdotenv": "^5.6",
+		"dompdf/dompdf": "^3.1"
+	},
+	"require-dev": {
+		"mikey179/vfsstream": "1.1.*"
+	}
+}

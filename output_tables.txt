@@ -1,0 +1,43 @@
+TABLE: jurnal
+id_jurnal | int | NO | PRI |  | auto_increment
+tanggal | date | NO |  |  | 
+id_kebun | int | NO | MUL |  | 
+id_pegawai | int | NO | MUL |  | 
+id_kegiatan | int | NO | MUL |  | 
+jam_mulai | time | NO |  |  | 
+jam_selesai | time | NO |  |  | 
+gaji | decimal(12,2) | NO |  |  | 
+bonus | decimal(12,2) | YES |  | 0.00 | 
+status_pembayaran | enum('Belum Dibayar','Sudah Dibayar') | YES |  | Belum Dibayar | 
+waktu_pembayaran | datetime | YES |  |  | 
+created_at | timestamp | YES |  | CURRENT_TIMESTAMP | DEFAULT_GENERATED
+updated_at | timestamp | YES |  | CURRENT_TIMESTAMP | DEFAULT_GENERATED on update CURRENT_TIMESTAMP
+TABLE: pegawai
+id_pegawai | int | NO | PRI |  | auto_increment
+nama_pegawai | varchar(100) | NO |  |  | 
+status | enum('Aktif','Nonaktif') | YES |  | Aktif | 
+created_at | timestamp | YES |  | CURRENT_TIMESTAMP | DEFAULT_GENERATED
+updated_at | timestamp | YES |  | CURRENT_TIMESTAMP | DEFAULT_GENERATED on update CURRENT_TIMESTAMP
+TABLE: kebun
+id_kebun | int | NO | PRI |  | auto_increment
+nama_kebun | varchar(100) | NO |  |  | 
+status | enum('Aktif','Nonaktif') | YES |  | Aktif | 
+created_at | timestamp | YES |  | CURRENT_TIMESTAMP | DEFAULT_GENERATED
+updated_at | timestamp | YES |  | CURRENT_TIMESTAMP | DEFAULT_GENERATED on update CURRENT_TIMESTAMP
+TABLE: kegiatan
+id_kegiatan | int | NO | PRI |  | auto_increment
+nama_kegiatan | varchar(100) | NO |  |  | 
+upah_per_jam | decimal(10,2) | NO |  |  | 
+created_at | timestamp | YES |  | CURRENT_TIMESTAMP | DEFAULT_GENERATED
+updated_at | timestamp | YES |  | CURRENT_TIMESTAMP | DEFAULT_GENERATED on update CURRENT_TIMESTAMP
+TABLE: users
+id_user | int | NO | PRI |  | auto_increment
+username | varchar(50) | NO | UNI |  | 
+password | varchar(255) | NO |  |  | 
+full_name | varchar(100) | NO |  |  | 
+id_role | int | NO | MUL |  | 
+remember_token | varchar(255) | YES |  |  | 
+created_at | timestamp | YES |  | CURRENT_TIMESTAMP | DEFAULT_GENERATED
+telegram_id | varchar(100) | YES |  |  | 
+telegram_username | varchar(100) | YES |  |  | 
+whatsapp_number | varchar(20) | YES |  |  | 
