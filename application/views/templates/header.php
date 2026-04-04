@@ -92,6 +92,10 @@
       <i class="bi bi-robot"></i>
       <span>Pengaturan AI</span>
     </a>
+    <a href="<?= base_url('whatsapp'); ?>" class="ts-nav-item <?= ($this->uri->segment(1) == 'whatsapp') ? 'active' : ''; ?>">
+      <i class="bi bi-whatsapp"></i>
+      <span>WhatsApp Bot</span>
+    </a>
     <a href="<?= base_url('api_docs'); ?>" class="ts-nav-item <?= ($this->uri->segment(1) == 'api_docs') ? 'active' : ''; ?>">
       <i class="bi bi-file-earmark-code"></i>
       <span>Dokumentasi API</span>

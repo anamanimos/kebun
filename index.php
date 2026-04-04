@@ -5,7 +5,9 @@ require_once __DIR__ . '/vendor/autoload.php';
 
 // Load environment variables
 if (file_exists(__DIR__ . '/.env')) {
-    $dotenv = Dotenv\Dotenv::createImmutable(__DIR__);
+    // Use the unsafe variant so existing getenv(...) calls across the app
+    // can read values loaded from .env during web requests.
+    $dotenv = Dotenv\Dotenv::createUnsafeImmutable(__DIR__);
     $dotenv->safeLoad();
 }
 /**

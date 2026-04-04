@@ -53,7 +53,8 @@
           <th class="ts-col-head ts-col-num ts-resizable" data-col="gaji" style="min-width:100px"><span class="col-letter">G</span><span class="col-name"><i class="bi bi-cash-stack"></i> Gaji</span><button class="ts-filter-trigger"><i class="bi bi-caret-down-fill"></i></button><div class="ts-resize-handle"></div></th>
           <th class="ts-col-head ts-col-num ts-resizable" data-col="bonus" style="min-width:90px"><span class="col-letter">H</span><span class="col-name"><i class="bi bi-gift"></i> Bonus</span><button class="ts-filter-trigger"><i class="bi bi-caret-down-fill"></i></button><div class="ts-resize-handle"></div></th>
           <th class="ts-col-head ts-col-num ts-resizable" data-col="total" style="min-width:105px"><span class="col-letter">I</span><span class="col-name"><i class="bi bi-calculator"></i> Total</span><button class="ts-filter-trigger"><i class="bi bi-caret-down-fill"></i></button><div class="ts-resize-handle"></div></th>
-          <th class="ts-col-head ts-resizable" data-col="status" style="min-width:95px"><span class="col-letter">J</span><span class="col-name"><i class="bi bi-check2-circle"></i> Status</span><button class="ts-filter-trigger"><i class="bi bi-caret-down-fill"></i></button><div class="ts-resize-handle"></div></th>
+          <th class="ts-col-head ts-resizable" data-col="keterangan" style="min-width:150px"><span class="col-letter">J</span><span class="col-name"><i class="bi bi-card-text"></i> Keterangan</span><button class="ts-filter-trigger"><i class="bi bi-caret-down-fill"></i></button><div class="ts-resize-handle"></div></th>
+          <th class="ts-col-head ts-resizable" data-col="status" style="min-width:95px"><span class="col-letter">K</span><span class="col-name"><i class="bi bi-check2-circle"></i> Status</span><button class="ts-filter-trigger"><i class="bi bi-caret-down-fill"></i></button><div class="ts-resize-handle"></div></th>
           <?php if (has_permission('edit_jurnal') || has_permission('delete_jurnal')): ?>
           <th class="ts-col-action-head" style="min-width:58px"></th>
           <?php endif; ?>
@@ -73,6 +74,7 @@
           <td><input type="text" inputmode="numeric" name="gaji" value="Rp 0" class="ts-cell-input ts-cell-num ts-currency"></td>
           <td><input type="text" inputmode="numeric" name="bonus" value="Rp 0" class="ts-cell-input ts-cell-num ts-currency"></td>
           <td class="ts-cell-total">Rp 0</td>
+          <td><input type="text" name="keterangan" placeholder="—" class="ts-cell-input"></td>
           <td><select name="status_pembayaran" class="ts-cell-input"><option value="Belum Dibayar">Belum</option><option value="Sudah Dibayar">Sudah</option></select></td>
           <td class="ts-col-action">
             <button onclick="saveRow(this)" class="ts-grid-btn ts-grid-btn-save" title="Simpan"><i class="bi bi-check-lg"></i></button>
@@ -99,6 +101,7 @@
               <td><input type="text" inputmode="numeric" name="gaji" value="<?= $j->gaji == 0 ? '0' : 'Rp ' . number_format($j->gaji, 0, ',', '.'); ?>" class="ts-cell-input ts-cell-num ts-currency" disabled></td>
               <td><input type="text" inputmode="numeric" name="bonus" value="<?= $j->bonus == 0 ? '0' : 'Rp ' . number_format($j->bonus, 0, ',', '.'); ?>" class="ts-cell-input ts-cell-num ts-currency" disabled></td>
               <td class="ts-cell-total">Rp <?= number_format($j->gaji + $j->bonus, 0, ',', '.'); ?></td>
+              <td><input type="text" name="keterangan" value="<?= htmlspecialchars($j->keterangan); ?>" class="ts-cell-input" disabled></td>
               <td><select name="status_pembayaran" class="ts-cell-input" disabled><option value="Belum Dibayar" <?= ($j->status_pembayaran == 'Belum Dibayar') ? 'selected' : ''; ?>>Belum</option><option value="Sudah Dibayar" <?= ($j->status_pembayaran == 'Sudah Dibayar') ? 'selected' : ''; ?>>Sudah</option></select></td>
               <?php if (has_permission('edit_jurnal') || has_permission('delete_jurnal')): ?>
               <td class="ts-col-action">
@@ -149,6 +152,7 @@
     <td><input type="text" inputmode="numeric" name="gaji" value="Rp 0" class="ts-cell-input ts-cell-num ts-currency"></td>
     <td><input type="text" inputmode="numeric" name="bonus" value="Rp 0" class="ts-cell-input ts-cell-num ts-currency"></td>
     <td class="ts-cell-total">Rp 0</td>
+    <td><input type="text" name="keterangan" placeholder="—" class="ts-cell-input"></td>
     <td><select name="status_pembayaran" class="ts-cell-input"><option value="Belum Dibayar">Belum</option><option value="Sudah Dibayar">Sudah</option></select></td>
     <td class="ts-col-action">
       <button onclick="saveRow(this)" class="ts-grid-btn ts-grid-btn-save" title="Simpan"><i class="bi bi-check-lg"></i></button>

@@ -23,7 +23,7 @@ date_default_timezone_set('Asia/Jakarta');
 | a PHP script and you can easily do that on your own.
 |
 */
-$config['base_url'] = (isset($_ENV['BASE_URL']) ? $_ENV['BASE_URL'] : 'http://app.test');
+$config['base_url'] = (isset($_ENV['BASE_URL']) ? $_ENV['BASE_URL'] : 'http://kebun.test');
 
 /*
 |--------------------------------------------------------------------------

@@ -57,4 +57,11 @@ class Pegawai_model extends CI_Model {
         $this->db->where_in('id_pegawai', $ids);
         return $this->db->delete($this->table);
     }
+
+    public function bulk_update_status($ids, $status)
+    {
+        if (empty($ids)) return false;
+        $this->db->where_in('id_pegawai', $ids);
+        return $this->db->update($this->table, ['status' => $status]);
+    }
 }

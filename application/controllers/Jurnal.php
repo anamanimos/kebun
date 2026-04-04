@@ -11,6 +11,8 @@ class Jurnal extends CI_Controller {
         $this->load->model('Pegawai_model');
         $this->load->model('Kebun_model');
         $this->load->model('Kegiatan_model');
+        $this->load->model('Chat_history_model');
+        $this->load->library('Tanisync_chat_service');
     }
 
     public function index()
@@ -75,6 +77,7 @@ class Jurnal extends CI_Controller {
             'jam_selesai'        => $this->input->post('jam_selesai'),
             'gaji'               => $this->input->post('gaji'),
             'bonus'              => $this->input->post('bonus') ?: 0,
+            'keterangan'         => $this->input->post('keterangan', TRUE),
             'status_pembayaran'  => $status ?: 'Belum Dibayar',
             'waktu_pembayaran'   => ($status === 'Sudah Dibayar') ? date('Y-m-d H:i:s') : null,
         ];
@@ -128,6 +131,7 @@ class Jurnal extends CI_Controller {
             'jam_selesai'        => $this->input->post('jam_selesai'),
             'gaji'               => $this->input->post('gaji'),
             'bonus'              => $this->input->post('bonus') ?: 0,
+            'keterangan'         => $this->input->post('keterangan', TRUE),
             'status_pembayaran'  => $status ?: 'Belum Dibayar',
             'waktu_pembayaran'   => ($status === 'Sudah Dibayar') ? ($this->input->post('waktu_pembayaran') ?: date('Y-m-d H:i:s')) : null,
         ];
@@ -163,8 +167,8 @@ class Jurnal extends CI_Controller {
         $sheet->setTitle('Jurnal Harian');
 
         // Header
-        $cols = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K'];
-        $headers = ['No', 'Tanggal', 'Pegawai', 'Kebun', 'Kegiatan', 'Jam Mulai', 'Jam Selesai', 'Gaji', 'Bonus', 'Total', 'Status'];
+        $cols = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L'];
+        $headers = ['No', 'Tanggal', 'Pegawai', 'Kebun', 'Kegiatan', 'Jam Mulai', 'Jam Selesai', 'Gaji', 'Bonus', 'Total', 'Keterangan', 'Status'];
         foreach ($headers as $index => $header) {
             $sheet->setCellValue($cols[$index] . '1', $header);
         }
@@ -183,7 +187,8 @@ class Jurnal extends CI_Controller {
             $sheet->setCellValue('H' . $row, $j->gaji);
             $sheet->setCellValue('I' . $row, $j->bonus);
             $sheet->setCellValue('J' . $row, $j->gaji + $j->bonus);
-            $sheet->setCellValue('K' . $row, $j->status_pembayaran);
+            $sheet->setCellValue('K' . $row, $j->keterangan);
+            $sheet->setCellValue('L' . $row, $j->status_pembayaran);
             $row++;
         }
 
@@ -265,74 +270,45 @@ class Jurnal extends CI_Controller {
             return;
         }
 
-        $id_kebun    = $this->input->post('id_kebun', TRUE);
-        $id_pegawai  = $this->input->post('id_pegawai', TRUE);
-        $id_kegiatan = $this->input->post('id_kegiatan', TRUE);
-
-        if (!$id_kebun || !$id_pegawai || !$id_kegiatan) {
-            echo json_encode(['status' => 'error', 'message' => 'Data AI tidak lengkap (Missing ID). Silakan coba lagi atau lengkapi kalimat Anda.']);
-            return;
-        }
-
-        // Verify IDs exist
-        if (!$this->Kebun_model->get_by_id($id_kebun)) {
-            echo json_encode(['status' => 'error', 'message' => 'Kebun tidak ditemukan (ID: '.$id_kebun.').']);
-            return;
-        }
-        if (!$this->Pegawai_model->get_by_id($id_pegawai)) {
-            echo json_encode(['status' => 'error', 'message' => 'Pegawai tidak ditemukan (ID: '.$id_pegawai.').']);
-            return;
-        }
-        if (!$this->Kegiatan_model->get_by_id($id_kegiatan)) {
-            echo json_encode(['status' => 'error', 'message' => 'Kegiatan tidak ditemukan (ID: '.$id_kegiatan.').']);
-            return;
-        }
-
-        $raw_tanggal = $this->input->post('tanggal', TRUE);
-        // Normalisasi tanggal jika AI menjawab "hari ini" atau format salah
-        if (!$raw_tanggal || strtolower(trim($raw_tanggal)) === 'hari ini' || !preg_match("/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/", $raw_tanggal)) {
-            $tanggal_valid = date('Y-m-d');
-        } else {
-            $tanggal_valid = $raw_tanggal;
-        }
-
-        $data = [
-            'tanggal'            => $tanggal_valid,
-            'id_kebun'           => $id_kebun,
-            'id_pegawai'         => $id_pegawai,
-            'id_kegiatan'        => $id_kegiatan,
-            'jam_mulai'          => $this->input->post('jam_mulai', TRUE) ?: '08:00',
-            'jam_selesai'        => $this->input->post('jam_selesai', TRUE) ?: '16:00',
-            'gaji'               => $this->input->post('gaji', TRUE) ?: 0,
-            'bonus'              => $this->input->post('bonus', TRUE) ?: 0,
-            'status_pembayaran'  => 'Belum Dibayar',
+        $user_id = (int) $this->session->userdata('user_id');
+        $conversation = [
+            'source' => 'web',
+            'user_id' => $user_id,
+            'channel_key' => 'web:user:' . $user_id,
         ];
 
-        // Validasi Duplikat (Backend Level)
-        $this->db->where([
-            'tanggal'      => $data['tanggal'],
-            'id_pegawai'   => $data['id_pegawai'],
-            'id_kebun'     => $data['id_kebun'],
-            'id_kegiatan'  => $data['id_kegiatan'],
-            'jam_mulai'    => $data['jam_mulai']
-        ]);
-        $is_duplicate = $this->db->get('jurnal')->num_rows() > 0;
+        $report_data = [
+            'tanggal' => $this->input->post('tanggal', TRUE),
+            'id_kebun' => $this->input->post('id_kebun', TRUE),
+            'id_pegawai' => $this->input->post('id_pegawai', TRUE),
+            'id_kegiatan' => $this->input->post('id_kegiatan', TRUE),
+            'jam_mulai' => $this->input->post('jam_mulai', TRUE),
+            'jam_selesai' => $this->input->post('jam_selesai', TRUE),
+            'gaji' => $this->input->post('gaji', TRUE),
+            'bonus' => $this->input->post('bonus', TRUE),
+            'keterangan' => $this->input->post('keterangan', TRUE),
+        ];
 
-        if ($is_duplicate) {
-            echo json_encode(['status' => 'error', 'message' => 'Laporan identik ini sudah ada di Jurnal Harian.']);
+        $save_result = $this->tanisync_chat_service->save_report_to_jurnal($report_data, $conversation);
+        if (!$save_result['success']) {
+            echo json_encode(['status' => 'error', 'message' => $save_result['message']]);
             return;
         }
 
-        $id = $this->Jurnal_model->insert($data);
+        $this->Chat_history_model->add(
+            $this->tanisync_chat_service->build_history_row(
+                $conversation,
+                'assistant',
+                $save_result['history_content']
+            )
+        );
 
-        // Rekam balasan konfirmasi ini ke riwayat chat AI
-        $this->load->model('Chat_history_model');
-        $this->Chat_history_model->add([
-            'user_id' => $this->session->userdata('user_id'),
-            'role'    => 'assistant',
-            'content' => 'Laporan sudah saya catatkan ke Jurnal Harian. Ada lagi yang bisa saya bantu?'
+        echo json_encode([
+            'status' => 'success',
+            'message' => 'Jurnal berhasil disimpan via AI',
+            'id' => $save_result['id'],
+            'history_content' => $save_result['history_content'],
+            'display_message' => $save_result['message'],
         ]);
-
-        echo json_encode(['status' => 'success', 'message' => 'Jurnal berhasil disimpan via AI', 'id' => $id]);
     }
 }

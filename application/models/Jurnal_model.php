@@ -182,4 +182,29 @@ class Jurnal_model extends CI_Model {
         $this->db->limit($limit);
         return $this->db->get()->result();
     }
+
+    public function get_for_whatsapp_reminder($tanggal, array $allowed_kebun_ids = [], $restrict_to_kebun = false)
+    {
+        $this->db->select('j.*, p.nama_pegawai, k.nama_kebun, g.nama_kegiatan');
+        $this->db->from('jurnal j');
+        $this->db->join('pegawai p', 'p.id_pegawai = j.id_pegawai');
+        $this->db->join('kebun k', 'k.id_kebun = j.id_kebun');
+        $this->db->join('kegiatan g', 'g.id_kegiatan = j.id_kegiatan');
+        $this->db->where('j.tanggal', $tanggal);
+        $this->db->where('j.status', 'Aktif');
+
+        if ($restrict_to_kebun) {
+            if (empty($allowed_kebun_ids)) {
+                return [];
+            }
+
+            $this->db->where_in('j.id_kebun', array_map('intval', $allowed_kebun_ids));
+        }
+
+        $this->db->order_by('k.nama_kebun', 'ASC');
+        $this->db->order_by('p.nama_pegawai', 'ASC');
+        $this->db->order_by('j.jam_mulai', 'ASC');
+
+        return $this->db->get()->result();
+    }
 }

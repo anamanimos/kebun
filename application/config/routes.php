@@ -68,4 +68,10 @@ $route['kegiatan/get_upah/(:num)'] = 'kegiatan/get_upah/$1';
 $route['jurnal'] = 'jurnal/index';
 $route['jurnal/(:any)'] = 'jurnal/$1';
 
+// WhatsApp Bot Routes
+$route['whatsapp/webhook'] = 'whatsapp_webhook/index';
+$route['whatsapp/reminder_dispatch'] = 'whatsapp_reminder/dispatch';
+$route['whatsapp/reminders'] = 'whatsapp/reminders';
+$route['whatsapp'] = 'whatsapp/index';
+
 

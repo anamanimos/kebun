@@ -1,0 +1,644 @@
+[
+    {
+        "device_id": "6281250575337@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "tes webhook lagi",
+            "chat_id": "6287859920141@s.whatsapp.net",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_name": "Anam",
+            "id": "3EB0A49D9D6E1A22946F74",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T06:21:32Z"
+        }
+    },
+    {
+        "device_id": "6281250575337@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "chat_id": "6282132092836-1488506911@g.us",
+            "from": "62881082706878@s.whatsapp.net",
+            "from_lid": "99901358747837@lid",
+            "from_name": "Sevencols",
+            "id": "3EB0C6A296416AF9E8FE2C",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T06:27:08Z"
+        }
+    },
+    {
+        "device_id": "6281250575337@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "*✅ Pembayaran Baru✅*\n\nPembayaran baru telah diterima.\nID: #PM002475\nNo. LSP: 2604016\nNama Order: CMT Celana Baggy\nNama Customer: Lutfi\nJumlah: Rp2.000.000\nMetode Pembayaran: BCA (A.N. Nurul Huda)\nDiinput Oleh: Choirul Anam\n\nCatatan: ",
+            "chat_id": "6282132092836-1488506911@g.us",
+            "from": "62881082706878@s.whatsapp.net",
+            "from_lid": "99901358747837@lid",
+            "from_name": "Sevencols",
+            "id": "3EB0C6A296416AF9E8FE2C",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T06:27:08Z"
+        }
+    },
+    {
+        "device_id": "6281250575337@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "logo nya udah bordir kak",
+            "chat_id": "6281234511392@s.whatsapp.net",
+            "chat_lid": "74105550336184@lid",
+            "from": "6281234511392@s.whatsapp.net",
+            "from_lid": "74105550336184@lid",
+            "from_name": "Gita Prismadianto",
+            "id": "3EB0F8B381DB50CBFFDFE6",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T06:42:38Z"
+        }
+    },
+    {
+        "device_id": "6281250575337@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "jadi gak perlu di perbaiki",
+            "chat_id": "6281234511392@s.whatsapp.net",
+            "chat_lid": "74105550336184@lid",
+            "from": "6281234511392@s.whatsapp.net",
+            "from_lid": "74105550336184@lid",
+            "from_name": "Gita Prismadianto",
+            "id": "3EB0FBEA80BFD5073D260A",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T06:42:46Z"
+        }
+    },
+    {
+        "device_id": "6281250575337@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "oh nggak kak, jadi yg rusak di tulisan ING sama gambar singa nya. kalau soal Logo di dada kiri sama kanan tidak usah diapa2kan.",
+            "chat_id": "6281234511392@s.whatsapp.net",
+            "chat_lid": "74105550336184@lid",
+            "from": "6281234511392@s.whatsapp.net",
+            "from_lid": "74105550336184@lid",
+            "from_name": "Gita Prismadianto",
+            "id": "3EB03A07F1B204602F03FB",
+            "is_from_me": false,
+            "quoted_body": "ditempel ulang dari jersey lama atau bordir ulang/tempel baru kak?",
+            "replied_to_id": "3EB0641ADAB2122BC0BB37",
+            "timestamp": "2026-04-04T06:45:12Z"
+        }
+    },
+    {
+        "device_id": "6281250575337@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "iya di jersey lama",
+            "chat_id": "6281234511392@s.whatsapp.net",
+            "chat_lid": "74105550336184@lid",
+            "from": "6281234511392@s.whatsapp.net",
+            "from_lid": "74105550336184@lid",
+            "from_name": "Gita Prismadianto",
+            "id": "3EB078A9FF81900E814E13",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T06:46:23Z"
+        }
+    },
+    {
+        "device_id": "6281250575337@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "makanya saya sudah ada jersey lama tinggal perbaiki sponsor nya aja yg rusak karena sablon polyflex",
+            "chat_id": "6281234511392@s.whatsapp.net",
+            "chat_lid": "74105550336184@lid",
+            "from": "6281234511392@s.whatsapp.net",
+            "from_lid": "74105550336184@lid",
+            "from_name": "Gita Prismadianto",
+            "id": "3EB0B560AE62914408B0FE",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T06:46:45Z"
+        }
+    },
+    {
+        "device_id": "6281250575337@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "udah jarang yg jual jersey itu soalnya mau saya rawat",
+            "chat_id": "6281234511392@s.whatsapp.net",
+            "chat_lid": "74105550336184@lid",
+            "from": "6281234511392@s.whatsapp.net",
+            "from_lid": "74105550336184@lid",
+            "from_name": "Gita Prismadianto",
+            "id": "3EB09509075202596B5B06",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T06:47:05Z"
+        }
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "tes masuk webhook",
+            "chat_id": "6287859920141@s.whatsapp.net",
+            "chat_lid": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "from_name": "Anam",
+            "id": "3EB0CE6BBD5658FBE5B5EC",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T06:49:44Z"
+        }
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "halo",
+            "chat_id": "6287859920141@s.whatsapp.net",
+            "chat_lid": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "from_name": "Anam",
+            "id": "3EB04E9229353A9405818D",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T08:41:13Z"
+        }
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message.ack",
+        "payload": {
+            "chat_id": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "ids": [
+                "3EB0A9D622A7D37FF2966C"
+            ],
+            "receipt_type": "delivered",
+            "receipt_type_description": "means the message was delivered to the device (but the user might not have noticed)."
+        },
+        "timestamp": "2026-04-04T08:41:22Z"
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "Halo",
+            "chat_id": "6287859920141@s.whatsapp.net",
+            "chat_lid": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "from_name": "Anam",
+            "id": "3EB08A8D7EC24DB13A9BD9",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T09:02:57Z"
+        }
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message.ack",
+        "payload": {
+            "chat_id": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "ids": [
+                "3EB036EBA11D7B4C3131F4"
+            ],
+            "receipt_type": "delivered",
+            "receipt_type_description": "means the message was delivered to the device (but the user might not have noticed)."
+        },
+        "timestamp": "2026-04-04T09:03:08Z"
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "siapa namamu?",
+            "chat_id": "6287859920141@s.whatsapp.net",
+            "chat_lid": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "from_name": "Anam",
+            "id": "3EB08B9C0DA41715D6838E",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T09:03:12Z"
+        }
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message.ack",
+        "payload": {
+            "chat_id": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "ids": [
+                "3EB06F1FC70420E337751C"
+            ],
+            "receipt_type": "delivered",
+            "receipt_type_description": "means the message was delivered to the device (but the user might not have noticed)."
+        },
+        "timestamp": "2026-04-04T09:03:20Z"
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "beri saya list pekerja",
+            "chat_id": "6287859920141@s.whatsapp.net",
+            "chat_lid": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "from_name": "Anam",
+            "id": "3EB0FAE1DF671FAB2AD421",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T09:03:35Z"
+        }
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "beri saya list pekerja",
+            "chat_id": "6287859920141@s.whatsapp.net",
+            "chat_lid": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "from_name": "Anam",
+            "id": "3EB0FAE1DF671FAB2AD421",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T09:03:35Z"
+        }
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message.ack",
+        "payload": {
+            "chat_id": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "ids": [
+                "3EB0DD9242ACB603CF9D6B"
+            ],
+            "receipt_type": "delivered",
+            "receipt_type_description": "means the message was delivered to the device (but the user might not have noticed)."
+        },
+        "timestamp": "2026-04-04T09:03:53Z"
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "beri saya list pekerja",
+            "chat_id": "6287859920141@s.whatsapp.net",
+            "chat_lid": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "from_name": "Anam",
+            "id": "3EB0FAE1DF671FAB2AD421",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T09:03:35Z"
+        }
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message.ack",
+        "payload": {
+            "chat_id": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "ids": [
+                "3EB0F5A3220909AF0B6B2B"
+            ],
+            "receipt_type": "delivered",
+            "receipt_type_description": "means the message was delivered to the device (but the user might not have noticed)."
+        },
+        "timestamp": "2026-04-04T09:04:01Z"
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "tolong ganti nama Budi Santoso ID 2 menjadi Rina, lalu aktifkan",
+            "chat_id": "6287859920141@s.whatsapp.net",
+            "chat_lid": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "from_name": "Anam",
+            "id": "3EB0F208481C39B54E3253",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T09:04:29Z"
+        }
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "tolong ganti nama Budi Santoso ID 2 menjadi Rina, lalu aktifkan",
+            "chat_id": "6287859920141@s.whatsapp.net",
+            "chat_lid": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "from_name": "Anam",
+            "id": "3EB0F208481C39B54E3253",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T09:04:29Z"
+        }
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message.ack",
+        "payload": {
+            "chat_id": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "ids": [
+                "3EB0F8990DE73277FA0D26"
+            ],
+            "receipt_type": "delivered",
+            "receipt_type_description": "means the message was delivered to the device (but the user might not have noticed)."
+        },
+        "timestamp": "2026-04-04T09:04:47Z"
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "tolong ganti nama Budi Santoso ID 2 menjadi Rina, lalu aktifkan",
+            "chat_id": "6287859920141@s.whatsapp.net",
+            "chat_lid": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "from_name": "Anam",
+            "id": "3EB0F208481C39B54E3253",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T09:04:29Z"
+        }
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message.ack",
+        "payload": {
+            "chat_id": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "ids": [
+                "3EB021BC7929CAFA218CFB"
+            ],
+            "receipt_type": "delivered",
+            "receipt_type_description": "means the message was delivered to the device (but the user might not have noticed)."
+        },
+        "timestamp": "2026-04-04T09:04:55Z"
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "ganti ID 2 menjadi Rina",
+            "chat_id": "6287859920141@s.whatsapp.net",
+            "chat_lid": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "from_name": "Anam",
+            "id": "3EB0DD19ACC9A171A438EC",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T09:06:32Z"
+        }
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message.ack",
+        "payload": {
+            "chat_id": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "ids": [
+                "3EB007890659F2D9E42A79"
+            ],
+            "receipt_type": "delivered",
+            "receipt_type_description": "means the message was delivered to the device (but the user might not have noticed)."
+        },
+        "timestamp": "2026-04-04T09:06:40Z"
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "sekarang beri saya list pegawai",
+            "chat_id": "6287859920141@s.whatsapp.net",
+            "chat_lid": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "from_name": "Anam",
+            "id": "3EB04740B28FE511E08E95",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T09:06:57Z"
+        }
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "sekarang beri saya list pegawai",
+            "chat_id": "6287859920141@s.whatsapp.net",
+            "chat_lid": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "from_name": "Anam",
+            "id": "3EB04740B28FE511E08E95",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T09:06:57Z"
+        }
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message.ack",
+        "payload": {
+            "chat_id": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "ids": [
+                "3EB05ED95D62AB8FCF9D23"
+            ],
+            "receipt_type": "delivered",
+            "receipt_type_description": "means the message was delivered to the device (but the user might not have noticed)."
+        },
+        "timestamp": "2026-04-04T09:07:10Z"
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "ganti ID 3 menjadi Dewi",
+            "chat_id": "6287859920141@s.whatsapp.net",
+            "chat_lid": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "from_name": "Anam",
+            "id": "3EB0B95C37912C8E8F64E8",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T09:07:39Z"
+        }
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message.ack",
+        "payload": {
+            "chat_id": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "ids": [
+                "3EB022711C5D310B7E80AF"
+            ],
+            "receipt_type": "delivered",
+            "receipt_type_description": "means the message was delivered to the device (but the user might not have noticed)."
+        },
+        "timestamp": "2026-04-04T09:07:50Z"
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "beri saya update list ppekerja",
+            "chat_id": "6287859920141@s.whatsapp.net",
+            "chat_lid": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "from_name": "Anam",
+            "id": "3EB0FAD6F43887BD60409F",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T09:08:06Z"
+        }
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message.ack",
+        "payload": {
+            "chat_id": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "ids": [
+                "3EB07BBE70BCC6E72A1FEE"
+            ],
+            "receipt_type": "delivered",
+            "receipt_type_description": "means the message was delivered to the device (but the user might not have noticed)."
+        },
+        "timestamp": "2026-04-04T09:08:15Z"
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "aktifkan dewi",
+            "chat_id": "6287859920141@s.whatsapp.net",
+            "chat_lid": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "from_name": "Anam",
+            "id": "3EB0E0E0398D4C1A1C2593",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T09:08:48Z"
+        }
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message.ack",
+        "payload": {
+            "chat_id": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "ids": [
+                "3EB01C950C40A584A8AAF0"
+            ],
+            "receipt_type": "delivered",
+            "receipt_type_description": "means the message was delivered to the device (but the user might not have noticed)."
+        },
+        "timestamp": "2026-04-04T09:08:55Z"
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message.ack",
+        "payload": {
+            "chat_id": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "ids": [
+                "3EB07BBE70BCC6E72A1FEE"
+            ],
+            "receipt_type": "delivered",
+            "receipt_type_description": "means the message was delivered to the device (but the user might not have noticed)."
+        },
+        "timestamp": "2026-04-04T09:10:24Z"
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message.ack",
+        "payload": {
+            "chat_id": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "ids": [
+                "3EB01C950C40A584A8AAF0"
+            ],
+            "receipt_type": "delivered",
+            "receipt_type_description": "means the message was delivered to the device (but the user might not have noticed)."
+        },
+        "timestamp": "2026-04-04T09:10:24Z"
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "kirimono aku list pegawai",
+            "chat_id": "6287859920141@s.whatsapp.net",
+            "chat_lid": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "from_name": "Anam",
+            "id": "3EB0715661FF12227778E9",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T09:29:37Z"
+        }
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message.ack",
+        "payload": {
+            "chat_id": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "ids": [
+                "3EB07993FC023359920567"
+            ],
+            "receipt_type": "delivered",
+            "receipt_type_description": "means the message was delivered to the device (but the user might not have noticed)."
+        },
+        "timestamp": "2026-04-04T09:29:49Z"
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message",
+        "payload": {
+            "body": "aktifno Mak e Anas",
+            "chat_id": "6287859920141@s.whatsapp.net",
+            "chat_lid": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "from_name": "Anam",
+            "id": "3EB0CD44C6121A3FFB37A1",
+            "is_from_me": false,
+            "timestamp": "2026-04-04T09:30:03Z"
+        }
+    },
+    {
+        "device_id": "6285126482717@s.whatsapp.net",
+        "event": "message.ack",
+        "payload": {
+            "chat_id": "36004912218266@lid",
+            "from": "6287859920141@s.whatsapp.net",
+            "from_lid": "36004912218266@lid",
+            "ids": [
+                "3EB084921707C8751DB91C"
+            ],
+            "receipt_type": "delivered",
+            "receipt_type_description": "means the message was delivered to the device (but the user might not have noticed)."
+        },
+        "timestamp": "2026-04-04T09:30:16Z"
+    }
+]

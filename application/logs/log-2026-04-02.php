@@ -11979,3 +11979,929 @@ INFO - 2026-04-02 18:13:24 --> Model "Chat_history_model" initialized
 INFO - 2026-04-02 18:13:24 --> Model "Jurnal_model" initialized
 INFO - 2026-04-02 18:13:32 --> Final output sent to browser
 DEBUG - 2026-04-02 18:13:32 --> Total execution time: 7.7189
+INFO - 2026-04-02 20:29:30 --> Config Class Initialized
+INFO - 2026-04-02 20:29:30 --> Hooks Class Initialized
+DEBUG - 2026-04-02 20:29:30 --> UTF-8 Support Enabled
+INFO - 2026-04-02 20:29:30 --> Utf8 Class Initialized
+INFO - 2026-04-02 20:29:30 --> URI Class Initialized
+DEBUG - 2026-04-02 20:29:30 --> No URI present. Default controller set.
+INFO - 2026-04-02 20:29:30 --> Router Class Initialized
+INFO - 2026-04-02 20:29:30 --> Output Class Initialized
+INFO - 2026-04-02 20:29:30 --> Security Class Initialized
+DEBUG - 2026-04-02 20:29:30 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 20:29:30 --> Input Class Initialized
+INFO - 2026-04-02 20:29:30 --> Language Class Initialized
+INFO - 2026-04-02 20:29:30 --> Loader Class Initialized
+INFO - 2026-04-02 20:29:30 --> Helper loaded: url_helper
+INFO - 2026-04-02 20:29:30 --> Helper loaded: form_helper
+INFO - 2026-04-02 20:29:30 --> Helper loaded: security_helper
+INFO - 2026-04-02 20:29:30 --> Helper loaded: auth_helper
+INFO - 2026-04-02 20:29:30 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 20:29:31 --> Database Driver Class Initialized
+INFO - 2026-04-02 20:29:31 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 20:29:31 --> Form Validation Class Initialized
+INFO - 2026-04-02 20:29:31 --> Controller Class Initialized
+INFO - 2026-04-02 20:29:31 --> Model "User_model" initialized
+INFO - 2026-04-02 20:29:31 --> Model "Role_model" initialized
+ERROR - 2026-04-02 20:29:31 --> Severity: Warning --> Undefined property: stdClass::$role_slug D:\laragon\www\kebun\application\helpers\auth_helper.php 22
+ERROR - 2026-04-02 20:29:31 --> Severity: Warning --> Undefined property: stdClass::$name_role D:\laragon\www\kebun\application\helpers\auth_helper.php 23
+ERROR - 2026-04-02 20:29:31 --> Severity: Warning --> Undefined property: stdClass::$role_slug D:\laragon\www\kebun\application\helpers\auth_helper.php 25
+INFO - 2026-04-02 20:29:31 --> Model "Jurnal_model" initialized
+INFO - 2026-04-02 20:29:31 --> File loaded: D:\laragon\www\kebun\application\views\templates/header.php
+INFO - 2026-04-02 20:29:31 --> File loaded: D:\laragon\www\kebun\application\views\dashboard/index.php
+INFO - 2026-04-02 20:29:31 --> File loaded: D:\laragon\www\kebun\application\views\templates/footer.php
+INFO - 2026-04-02 20:29:31 --> Final output sent to browser
+DEBUG - 2026-04-02 20:29:31 --> Total execution time: 1.0494
+INFO - 2026-04-02 20:29:37 --> Config Class Initialized
+INFO - 2026-04-02 20:29:37 --> Hooks Class Initialized
+DEBUG - 2026-04-02 20:29:37 --> UTF-8 Support Enabled
+INFO - 2026-04-02 20:29:37 --> Utf8 Class Initialized
+INFO - 2026-04-02 20:29:37 --> URI Class Initialized
+INFO - 2026-04-02 20:29:37 --> Router Class Initialized
+INFO - 2026-04-02 20:29:37 --> Output Class Initialized
+INFO - 2026-04-02 20:29:37 --> Security Class Initialized
+DEBUG - 2026-04-02 20:29:37 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 20:29:37 --> Input Class Initialized
+INFO - 2026-04-02 20:29:37 --> Language Class Initialized
+ERROR - 2026-04-02 20:29:37 --> 404 Page Not Found: Faviconico/index
+INFO - 2026-04-02 20:35:26 --> Config Class Initialized
+INFO - 2026-04-02 20:35:26 --> Hooks Class Initialized
+DEBUG - 2026-04-02 20:35:26 --> UTF-8 Support Enabled
+INFO - 2026-04-02 20:35:26 --> Utf8 Class Initialized
+INFO - 2026-04-02 20:35:26 --> URI Class Initialized
+DEBUG - 2026-04-02 20:35:26 --> No URI present. Default controller set.
+INFO - 2026-04-02 20:35:26 --> Router Class Initialized
+INFO - 2026-04-02 20:35:26 --> Output Class Initialized
+INFO - 2026-04-02 20:35:26 --> Security Class Initialized
+DEBUG - 2026-04-02 20:35:26 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 20:35:26 --> Input Class Initialized
+INFO - 2026-04-02 20:35:26 --> Language Class Initialized
+INFO - 2026-04-02 20:35:26 --> Loader Class Initialized
+INFO - 2026-04-02 20:35:26 --> Helper loaded: url_helper
+INFO - 2026-04-02 20:35:26 --> Helper loaded: form_helper
+INFO - 2026-04-02 20:35:26 --> Helper loaded: security_helper
+INFO - 2026-04-02 20:35:26 --> Helper loaded: auth_helper
+INFO - 2026-04-02 20:35:26 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 20:35:26 --> Database Driver Class Initialized
+INFO - 2026-04-02 20:35:26 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 20:35:26 --> Form Validation Class Initialized
+INFO - 2026-04-02 20:35:26 --> Controller Class Initialized
+INFO - 2026-04-02 20:35:26 --> Model "Jurnal_model" initialized
+INFO - 2026-04-02 20:35:26 --> File loaded: D:\laragon\www\kebun\application\views\templates/header.php
+INFO - 2026-04-02 20:35:26 --> File loaded: D:\laragon\www\kebun\application\views\dashboard/index.php
+INFO - 2026-04-02 20:35:26 --> File loaded: D:\laragon\www\kebun\application\views\templates/footer.php
+INFO - 2026-04-02 20:35:26 --> Final output sent to browser
+DEBUG - 2026-04-02 20:35:26 --> Total execution time: 0.0805
+INFO - 2026-04-02 20:35:33 --> Config Class Initialized
+INFO - 2026-04-02 20:35:33 --> Hooks Class Initialized
+DEBUG - 2026-04-02 20:35:33 --> UTF-8 Support Enabled
+INFO - 2026-04-02 20:35:33 --> Utf8 Class Initialized
+INFO - 2026-04-02 20:35:33 --> URI Class Initialized
+INFO - 2026-04-02 20:35:33 --> Router Class Initialized
+INFO - 2026-04-02 20:35:33 --> Output Class Initialized
+INFO - 2026-04-02 20:35:33 --> Security Class Initialized
+DEBUG - 2026-04-02 20:35:33 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 20:35:33 --> Input Class Initialized
+INFO - 2026-04-02 20:35:33 --> Language Class Initialized
+INFO - 2026-04-02 20:35:33 --> Loader Class Initialized
+INFO - 2026-04-02 20:35:33 --> Helper loaded: url_helper
+INFO - 2026-04-02 20:35:33 --> Helper loaded: form_helper
+INFO - 2026-04-02 20:35:33 --> Helper loaded: security_helper
+INFO - 2026-04-02 20:35:33 --> Helper loaded: auth_helper
+INFO - 2026-04-02 20:35:33 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 20:35:33 --> Database Driver Class Initialized
+INFO - 2026-04-02 20:35:33 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 20:35:33 --> Form Validation Class Initialized
+INFO - 2026-04-02 20:35:33 --> Controller Class Initialized
+INFO - 2026-04-02 20:35:33 --> Model "User_model" initialized
+INFO - 2026-04-02 20:35:33 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 20:35:33 --> Model "Kebun_model" initialized
+INFO - 2026-04-02 20:35:33 --> Model "Kegiatan_model" initialized
+INFO - 2026-04-02 20:35:33 --> Model "Ai_config_model" initialized
+INFO - 2026-04-02 20:35:33 --> Model "Chat_history_model" initialized
+INFO - 2026-04-02 20:35:33 --> Model "Jurnal_model" initialized
+INFO - 2026-04-02 20:35:33 --> File loaded: D:\laragon\www\kebun\application\views\templates/header.php
+INFO - 2026-04-02 20:35:33 --> File loaded: D:\laragon\www\kebun\application\views\chat/index.php
+INFO - 2026-04-02 20:35:33 --> File loaded: D:\laragon\www\kebun\application\views\templates/footer.php
+INFO - 2026-04-02 20:35:33 --> Final output sent to browser
+DEBUG - 2026-04-02 20:35:33 --> Total execution time: 0.3840
+INFO - 2026-04-02 20:35:34 --> Config Class Initialized
+INFO - 2026-04-02 20:35:34 --> Hooks Class Initialized
+DEBUG - 2026-04-02 20:35:34 --> UTF-8 Support Enabled
+INFO - 2026-04-02 20:35:34 --> Utf8 Class Initialized
+INFO - 2026-04-02 20:35:34 --> URI Class Initialized
+INFO - 2026-04-02 20:35:34 --> Router Class Initialized
+INFO - 2026-04-02 20:35:34 --> Output Class Initialized
+INFO - 2026-04-02 20:35:34 --> Security Class Initialized
+DEBUG - 2026-04-02 20:35:34 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 20:35:34 --> Input Class Initialized
+INFO - 2026-04-02 20:35:34 --> Language Class Initialized
+ERROR - 2026-04-02 20:35:34 --> 404 Page Not Found: Faviconico/index
+INFO - 2026-04-02 20:35:53 --> Config Class Initialized
+INFO - 2026-04-02 20:35:53 --> Hooks Class Initialized
+DEBUG - 2026-04-02 20:35:53 --> UTF-8 Support Enabled
+INFO - 2026-04-02 20:35:53 --> Utf8 Class Initialized
+INFO - 2026-04-02 20:35:53 --> URI Class Initialized
+INFO - 2026-04-02 20:35:53 --> Router Class Initialized
+INFO - 2026-04-02 20:35:53 --> Output Class Initialized
+INFO - 2026-04-02 20:35:53 --> Security Class Initialized
+DEBUG - 2026-04-02 20:35:53 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 20:35:53 --> Input Class Initialized
+INFO - 2026-04-02 20:35:53 --> Language Class Initialized
+INFO - 2026-04-02 20:35:53 --> Loader Class Initialized
+INFO - 2026-04-02 20:35:53 --> Helper loaded: url_helper
+INFO - 2026-04-02 20:35:53 --> Helper loaded: form_helper
+INFO - 2026-04-02 20:35:53 --> Helper loaded: security_helper
+INFO - 2026-04-02 20:35:53 --> Helper loaded: auth_helper
+INFO - 2026-04-02 20:35:53 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 20:35:53 --> Database Driver Class Initialized
+INFO - 2026-04-02 20:35:53 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 20:35:53 --> Form Validation Class Initialized
+INFO - 2026-04-02 20:35:53 --> Controller Class Initialized
+INFO - 2026-04-02 20:35:53 --> Model "User_model" initialized
+INFO - 2026-04-02 20:35:53 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 20:35:53 --> Model "Kebun_model" initialized
+INFO - 2026-04-02 20:35:53 --> Model "Kegiatan_model" initialized
+INFO - 2026-04-02 20:35:53 --> Model "Ai_config_model" initialized
+INFO - 2026-04-02 20:35:53 --> Model "Chat_history_model" initialized
+INFO - 2026-04-02 20:35:53 --> Model "Jurnal_model" initialized
+INFO - 2026-04-02 20:36:00 --> Final output sent to browser
+DEBUG - 2026-04-02 20:36:00 --> Total execution time: 6.8453
+INFO - 2026-04-02 20:51:58 --> Config Class Initialized
+INFO - 2026-04-02 20:51:58 --> Hooks Class Initialized
+DEBUG - 2026-04-02 20:51:58 --> UTF-8 Support Enabled
+INFO - 2026-04-02 20:51:58 --> Utf8 Class Initialized
+INFO - 2026-04-02 20:51:58 --> URI Class Initialized
+INFO - 2026-04-02 20:51:58 --> Router Class Initialized
+INFO - 2026-04-02 20:51:58 --> Output Class Initialized
+INFO - 2026-04-02 20:51:58 --> Security Class Initialized
+DEBUG - 2026-04-02 20:51:58 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 20:51:58 --> Input Class Initialized
+INFO - 2026-04-02 20:51:58 --> Language Class Initialized
+INFO - 2026-04-02 20:51:58 --> Loader Class Initialized
+INFO - 2026-04-02 20:51:58 --> Helper loaded: url_helper
+INFO - 2026-04-02 20:51:58 --> Helper loaded: form_helper
+INFO - 2026-04-02 20:51:58 --> Helper loaded: security_helper
+INFO - 2026-04-02 20:51:58 --> Helper loaded: auth_helper
+INFO - 2026-04-02 20:51:58 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 20:51:58 --> Database Driver Class Initialized
+INFO - 2026-04-02 20:51:58 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 20:51:58 --> Form Validation Class Initialized
+INFO - 2026-04-02 20:51:58 --> Controller Class Initialized
+INFO - 2026-04-02 20:51:58 --> Model "User_model" initialized
+INFO - 2026-04-02 20:51:58 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 20:51:58 --> Model "Kebun_model" initialized
+INFO - 2026-04-02 20:51:58 --> Model "Kegiatan_model" initialized
+INFO - 2026-04-02 20:51:58 --> Model "Ai_config_model" initialized
+INFO - 2026-04-02 20:51:58 --> Model "Chat_history_model" initialized
+INFO - 2026-04-02 20:51:58 --> Model "Jurnal_model" initialized
+INFO - 2026-04-02 20:51:58 --> File loaded: D:\laragon\www\kebun\application\views\templates/header.php
+INFO - 2026-04-02 20:51:58 --> File loaded: D:\laragon\www\kebun\application\views\chat/index.php
+INFO - 2026-04-02 20:51:58 --> File loaded: D:\laragon\www\kebun\application\views\templates/footer.php
+INFO - 2026-04-02 20:51:58 --> Final output sent to browser
+DEBUG - 2026-04-02 20:51:58 --> Total execution time: 0.1112
+INFO - 2026-04-02 20:51:59 --> Config Class Initialized
+INFO - 2026-04-02 20:51:59 --> Hooks Class Initialized
+DEBUG - 2026-04-02 20:51:59 --> UTF-8 Support Enabled
+INFO - 2026-04-02 20:51:59 --> Utf8 Class Initialized
+INFO - 2026-04-02 20:51:59 --> URI Class Initialized
+INFO - 2026-04-02 20:51:59 --> Router Class Initialized
+INFO - 2026-04-02 20:51:59 --> Output Class Initialized
+INFO - 2026-04-02 20:51:59 --> Security Class Initialized
+DEBUG - 2026-04-02 20:51:59 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 20:51:59 --> Input Class Initialized
+INFO - 2026-04-02 20:51:59 --> Language Class Initialized
+ERROR - 2026-04-02 20:51:59 --> 404 Page Not Found: Faviconico/index
+INFO - 2026-04-02 20:52:01 --> Config Class Initialized
+INFO - 2026-04-02 20:52:01 --> Hooks Class Initialized
+DEBUG - 2026-04-02 20:52:01 --> UTF-8 Support Enabled
+INFO - 2026-04-02 20:52:01 --> Utf8 Class Initialized
+INFO - 2026-04-02 20:52:01 --> URI Class Initialized
+INFO - 2026-04-02 20:52:01 --> Router Class Initialized
+INFO - 2026-04-02 20:52:01 --> Output Class Initialized
+INFO - 2026-04-02 20:52:01 --> Security Class Initialized
+DEBUG - 2026-04-02 20:52:01 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 20:52:01 --> Input Class Initialized
+INFO - 2026-04-02 20:52:01 --> Language Class Initialized
+INFO - 2026-04-02 20:52:01 --> Loader Class Initialized
+INFO - 2026-04-02 20:52:01 --> Helper loaded: url_helper
+INFO - 2026-04-02 20:52:01 --> Helper loaded: form_helper
+INFO - 2026-04-02 20:52:01 --> Helper loaded: security_helper
+INFO - 2026-04-02 20:52:01 --> Helper loaded: auth_helper
+INFO - 2026-04-02 20:52:01 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 20:52:01 --> Database Driver Class Initialized
+INFO - 2026-04-02 20:52:01 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 20:52:01 --> Form Validation Class Initialized
+INFO - 2026-04-02 20:52:01 --> Controller Class Initialized
+INFO - 2026-04-02 20:52:01 --> Model "User_model" initialized
+INFO - 2026-04-02 20:52:01 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 20:52:01 --> Model "Kebun_model" initialized
+INFO - 2026-04-02 20:52:01 --> Model "Kegiatan_model" initialized
+INFO - 2026-04-02 20:52:01 --> Model "Ai_config_model" initialized
+INFO - 2026-04-02 20:52:01 --> Model "Chat_history_model" initialized
+INFO - 2026-04-02 20:52:01 --> Model "Jurnal_model" initialized
+INFO - 2026-04-02 20:52:05 --> Final output sent to browser
+DEBUG - 2026-04-02 20:52:05 --> Total execution time: 4.1048
+INFO - 2026-04-02 20:52:09 --> Config Class Initialized
+INFO - 2026-04-02 20:52:09 --> Hooks Class Initialized
+DEBUG - 2026-04-02 20:52:09 --> UTF-8 Support Enabled
+INFO - 2026-04-02 20:52:09 --> Utf8 Class Initialized
+INFO - 2026-04-02 20:52:09 --> URI Class Initialized
+INFO - 2026-04-02 20:52:09 --> Router Class Initialized
+INFO - 2026-04-02 20:52:09 --> Output Class Initialized
+INFO - 2026-04-02 20:52:09 --> Security Class Initialized
+DEBUG - 2026-04-02 20:52:09 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 20:52:09 --> Input Class Initialized
+INFO - 2026-04-02 20:52:09 --> Language Class Initialized
+INFO - 2026-04-02 20:52:09 --> Loader Class Initialized
+INFO - 2026-04-02 20:52:09 --> Helper loaded: url_helper
+INFO - 2026-04-02 20:52:09 --> Helper loaded: form_helper
+INFO - 2026-04-02 20:52:09 --> Helper loaded: security_helper
+INFO - 2026-04-02 20:52:09 --> Helper loaded: auth_helper
+INFO - 2026-04-02 20:52:09 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 20:52:09 --> Database Driver Class Initialized
+INFO - 2026-04-02 20:52:09 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 20:52:09 --> Form Validation Class Initialized
+INFO - 2026-04-02 20:52:09 --> Controller Class Initialized
+INFO - 2026-04-02 20:52:09 --> Model "User_model" initialized
+INFO - 2026-04-02 20:52:09 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 20:52:09 --> Model "Kebun_model" initialized
+INFO - 2026-04-02 20:52:09 --> Model "Kegiatan_model" initialized
+INFO - 2026-04-02 20:52:09 --> Model "Ai_config_model" initialized
+INFO - 2026-04-02 20:52:09 --> Model "Chat_history_model" initialized
+INFO - 2026-04-02 20:52:09 --> Model "Jurnal_model" initialized
+INFO - 2026-04-02 20:52:12 --> Final output sent to browser
+DEBUG - 2026-04-02 20:52:12 --> Total execution time: 2.8925
+INFO - 2026-04-02 20:52:16 --> Config Class Initialized
+INFO - 2026-04-02 20:52:16 --> Hooks Class Initialized
+DEBUG - 2026-04-02 20:52:16 --> UTF-8 Support Enabled
+INFO - 2026-04-02 20:52:16 --> Utf8 Class Initialized
+INFO - 2026-04-02 20:52:16 --> URI Class Initialized
+INFO - 2026-04-02 20:52:16 --> Router Class Initialized
+INFO - 2026-04-02 20:52:16 --> Output Class Initialized
+INFO - 2026-04-02 20:52:16 --> Security Class Initialized
+DEBUG - 2026-04-02 20:52:16 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 20:52:16 --> Input Class Initialized
+INFO - 2026-04-02 20:52:16 --> Language Class Initialized
+INFO - 2026-04-02 20:52:16 --> Loader Class Initialized
+INFO - 2026-04-02 20:52:16 --> Helper loaded: url_helper
+INFO - 2026-04-02 20:52:16 --> Helper loaded: form_helper
+INFO - 2026-04-02 20:52:16 --> Helper loaded: security_helper
+INFO - 2026-04-02 20:52:16 --> Helper loaded: auth_helper
+INFO - 2026-04-02 20:52:16 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 20:52:16 --> Database Driver Class Initialized
+INFO - 2026-04-02 20:52:16 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 20:52:16 --> Form Validation Class Initialized
+INFO - 2026-04-02 20:52:16 --> Controller Class Initialized
+INFO - 2026-04-02 20:52:16 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 20:52:16 --> File loaded: D:\laragon\www\kebun\application\views\templates/header.php
+INFO - 2026-04-02 20:52:16 --> File loaded: D:\laragon\www\kebun\application\views\pegawai/index.php
+INFO - 2026-04-02 20:52:16 --> File loaded: D:\laragon\www\kebun\application\views\templates/footer.php
+INFO - 2026-04-02 20:52:16 --> Final output sent to browser
+DEBUG - 2026-04-02 20:52:16 --> Total execution time: 0.0869
+INFO - 2026-04-02 20:53:55 --> Config Class Initialized
+INFO - 2026-04-02 20:53:55 --> Hooks Class Initialized
+DEBUG - 2026-04-02 20:53:55 --> UTF-8 Support Enabled
+INFO - 2026-04-02 20:53:55 --> Utf8 Class Initialized
+INFO - 2026-04-02 20:53:55 --> URI Class Initialized
+INFO - 2026-04-02 20:53:55 --> Router Class Initialized
+INFO - 2026-04-02 20:53:55 --> Output Class Initialized
+INFO - 2026-04-02 20:53:55 --> Security Class Initialized
+DEBUG - 2026-04-02 20:53:55 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 20:53:55 --> Input Class Initialized
+INFO - 2026-04-02 20:53:55 --> Language Class Initialized
+INFO - 2026-04-02 20:53:55 --> Loader Class Initialized
+INFO - 2026-04-02 20:53:55 --> Helper loaded: url_helper
+INFO - 2026-04-02 20:53:55 --> Helper loaded: form_helper
+INFO - 2026-04-02 20:53:55 --> Helper loaded: security_helper
+INFO - 2026-04-02 20:53:55 --> Helper loaded: auth_helper
+INFO - 2026-04-02 20:53:55 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 20:53:55 --> Database Driver Class Initialized
+INFO - 2026-04-02 20:53:55 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 20:53:55 --> Form Validation Class Initialized
+INFO - 2026-04-02 20:53:55 --> Controller Class Initialized
+INFO - 2026-04-02 20:53:55 --> Model "Ai_config_model" initialized
+INFO - 2026-04-02 20:53:55 --> File loaded: D:\laragon\www\kebun\application\views\templates/header.php
+INFO - 2026-04-02 20:53:55 --> File loaded: D:\laragon\www\kebun\application\views\ai_settings/index.php
+INFO - 2026-04-02 20:53:55 --> File loaded: D:\laragon\www\kebun\application\views\templates/footer.php
+INFO - 2026-04-02 20:53:55 --> Final output sent to browser
+DEBUG - 2026-04-02 20:53:55 --> Total execution time: 0.1008
+INFO - 2026-04-02 20:54:00 --> Config Class Initialized
+INFO - 2026-04-02 20:54:00 --> Hooks Class Initialized
+DEBUG - 2026-04-02 20:54:00 --> UTF-8 Support Enabled
+INFO - 2026-04-02 20:54:00 --> Utf8 Class Initialized
+INFO - 2026-04-02 20:54:00 --> URI Class Initialized
+INFO - 2026-04-02 20:54:00 --> Router Class Initialized
+INFO - 2026-04-02 20:54:00 --> Output Class Initialized
+INFO - 2026-04-02 20:54:00 --> Security Class Initialized
+DEBUG - 2026-04-02 20:54:00 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 20:54:00 --> Input Class Initialized
+INFO - 2026-04-02 20:54:00 --> Language Class Initialized
+INFO - 2026-04-02 20:54:00 --> Loader Class Initialized
+INFO - 2026-04-02 20:54:00 --> Helper loaded: url_helper
+INFO - 2026-04-02 20:54:00 --> Helper loaded: form_helper
+INFO - 2026-04-02 20:54:00 --> Helper loaded: security_helper
+INFO - 2026-04-02 20:54:00 --> Helper loaded: auth_helper
+INFO - 2026-04-02 20:54:00 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 20:54:00 --> Database Driver Class Initialized
+INFO - 2026-04-02 20:54:00 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 20:54:00 --> Form Validation Class Initialized
+INFO - 2026-04-02 20:54:00 --> Controller Class Initialized
+INFO - 2026-04-02 20:54:00 --> Model "User_model" initialized
+INFO - 2026-04-02 20:54:00 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 20:54:00 --> Model "Kebun_model" initialized
+INFO - 2026-04-02 20:54:00 --> Model "Kegiatan_model" initialized
+INFO - 2026-04-02 20:54:00 --> Model "Ai_config_model" initialized
+INFO - 2026-04-02 20:54:00 --> Model "Chat_history_model" initialized
+INFO - 2026-04-02 20:54:00 --> Model "Jurnal_model" initialized
+INFO - 2026-04-02 20:54:00 --> File loaded: D:\laragon\www\kebun\application\views\templates/header.php
+INFO - 2026-04-02 20:54:00 --> File loaded: D:\laragon\www\kebun\application\views\chat/index.php
+INFO - 2026-04-02 20:54:00 --> File loaded: D:\laragon\www\kebun\application\views\templates/footer.php
+INFO - 2026-04-02 20:54:00 --> Final output sent to browser
+DEBUG - 2026-04-02 20:54:00 --> Total execution time: 0.1025
+INFO - 2026-04-02 20:54:12 --> Config Class Initialized
+INFO - 2026-04-02 20:54:12 --> Hooks Class Initialized
+DEBUG - 2026-04-02 20:54:12 --> UTF-8 Support Enabled
+INFO - 2026-04-02 20:54:12 --> Utf8 Class Initialized
+INFO - 2026-04-02 20:54:12 --> URI Class Initialized
+INFO - 2026-04-02 20:54:12 --> Router Class Initialized
+INFO - 2026-04-02 20:54:12 --> Output Class Initialized
+INFO - 2026-04-02 20:54:12 --> Security Class Initialized
+DEBUG - 2026-04-02 20:54:12 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 20:54:12 --> Input Class Initialized
+INFO - 2026-04-02 20:54:12 --> Language Class Initialized
+INFO - 2026-04-02 20:54:12 --> Loader Class Initialized
+INFO - 2026-04-02 20:54:12 --> Helper loaded: url_helper
+INFO - 2026-04-02 20:54:12 --> Helper loaded: form_helper
+INFO - 2026-04-02 20:54:12 --> Helper loaded: security_helper
+INFO - 2026-04-02 20:54:12 --> Helper loaded: auth_helper
+INFO - 2026-04-02 20:54:12 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 20:54:12 --> Database Driver Class Initialized
+INFO - 2026-04-02 20:54:12 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 20:54:12 --> Form Validation Class Initialized
+INFO - 2026-04-02 20:54:12 --> Controller Class Initialized
+INFO - 2026-04-02 20:54:12 --> Model "User_model" initialized
+INFO - 2026-04-02 20:54:12 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 20:54:12 --> Model "Kebun_model" initialized
+INFO - 2026-04-02 20:54:12 --> Model "Kegiatan_model" initialized
+INFO - 2026-04-02 20:54:12 --> Model "Ai_config_model" initialized
+INFO - 2026-04-02 20:54:12 --> Model "Chat_history_model" initialized
+INFO - 2026-04-02 20:54:12 --> Model "Jurnal_model" initialized
+INFO - 2026-04-02 20:54:17 --> Final output sent to browser
+DEBUG - 2026-04-02 20:54:17 --> Total execution time: 5.7197
+INFO - 2026-04-02 20:57:16 --> Config Class Initialized
+INFO - 2026-04-02 20:57:16 --> Hooks Class Initialized
+DEBUG - 2026-04-02 20:57:16 --> UTF-8 Support Enabled
+INFO - 2026-04-02 20:57:16 --> Utf8 Class Initialized
+INFO - 2026-04-02 20:57:16 --> URI Class Initialized
+INFO - 2026-04-02 20:57:16 --> Router Class Initialized
+INFO - 2026-04-02 20:57:16 --> Output Class Initialized
+INFO - 2026-04-02 20:57:16 --> Security Class Initialized
+DEBUG - 2026-04-02 20:57:16 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 20:57:16 --> Input Class Initialized
+INFO - 2026-04-02 20:57:16 --> Language Class Initialized
+INFO - 2026-04-02 20:57:16 --> Loader Class Initialized
+INFO - 2026-04-02 20:57:16 --> Helper loaded: url_helper
+INFO - 2026-04-02 20:57:16 --> Helper loaded: form_helper
+INFO - 2026-04-02 20:57:16 --> Helper loaded: security_helper
+INFO - 2026-04-02 20:57:16 --> Helper loaded: auth_helper
+INFO - 2026-04-02 20:57:16 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 20:57:16 --> Database Driver Class Initialized
+INFO - 2026-04-02 20:57:16 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 20:57:16 --> Form Validation Class Initialized
+INFO - 2026-04-02 20:57:16 --> Controller Class Initialized
+INFO - 2026-04-02 20:57:16 --> File loaded: D:\laragon\www\kebun\application\views\templates/header.php
+INFO - 2026-04-02 20:57:16 --> File loaded: D:\laragon\www\kebun\application\views\api_docs/index.php
+INFO - 2026-04-02 20:57:16 --> File loaded: D:\laragon\www\kebun\application\views\templates/footer.php
+INFO - 2026-04-02 20:57:16 --> Final output sent to browser
+DEBUG - 2026-04-02 20:57:16 --> Total execution time: 0.0954
+INFO - 2026-04-02 21:02:48 --> Config Class Initialized
+INFO - 2026-04-02 21:02:48 --> Hooks Class Initialized
+DEBUG - 2026-04-02 21:02:48 --> UTF-8 Support Enabled
+INFO - 2026-04-02 21:02:48 --> Utf8 Class Initialized
+INFO - 2026-04-02 21:02:48 --> URI Class Initialized
+INFO - 2026-04-02 21:02:48 --> Router Class Initialized
+INFO - 2026-04-02 21:02:48 --> Output Class Initialized
+INFO - 2026-04-02 21:02:48 --> Security Class Initialized
+DEBUG - 2026-04-02 21:02:48 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 21:02:48 --> Input Class Initialized
+INFO - 2026-04-02 21:02:48 --> Language Class Initialized
+INFO - 2026-04-02 21:02:48 --> Loader Class Initialized
+INFO - 2026-04-02 21:02:48 --> Helper loaded: url_helper
+INFO - 2026-04-02 21:02:48 --> Helper loaded: form_helper
+INFO - 2026-04-02 21:02:48 --> Helper loaded: security_helper
+INFO - 2026-04-02 21:02:48 --> Helper loaded: auth_helper
+INFO - 2026-04-02 21:02:48 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 21:02:48 --> Database Driver Class Initialized
+INFO - 2026-04-02 21:02:48 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 21:02:48 --> Form Validation Class Initialized
+INFO - 2026-04-02 21:02:48 --> Controller Class Initialized
+INFO - 2026-04-02 21:02:48 --> Model "User_model" initialized
+INFO - 2026-04-02 21:02:48 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 21:02:48 --> Model "Kebun_model" initialized
+INFO - 2026-04-02 21:02:48 --> Model "Kegiatan_model" initialized
+INFO - 2026-04-02 21:02:48 --> Model "Ai_config_model" initialized
+INFO - 2026-04-02 21:02:48 --> Model "Chat_history_model" initialized
+INFO - 2026-04-02 21:02:48 --> Model "Jurnal_model" initialized
+INFO - 2026-04-02 21:02:48 --> File loaded: D:\laragon\www\kebun\application\views\templates/header.php
+INFO - 2026-04-02 21:02:48 --> File loaded: D:\laragon\www\kebun\application\views\chat/index.php
+INFO - 2026-04-02 21:02:48 --> File loaded: D:\laragon\www\kebun\application\views\templates/footer.php
+INFO - 2026-04-02 21:02:48 --> Final output sent to browser
+DEBUG - 2026-04-02 21:02:48 --> Total execution time: 0.1135
+INFO - 2026-04-02 21:07:38 --> Config Class Initialized
+INFO - 2026-04-02 21:07:38 --> Hooks Class Initialized
+DEBUG - 2026-04-02 21:07:38 --> UTF-8 Support Enabled
+INFO - 2026-04-02 21:07:38 --> Utf8 Class Initialized
+INFO - 2026-04-02 21:07:38 --> URI Class Initialized
+INFO - 2026-04-02 21:07:38 --> Router Class Initialized
+INFO - 2026-04-02 21:07:38 --> Output Class Initialized
+INFO - 2026-04-02 21:07:38 --> Security Class Initialized
+DEBUG - 2026-04-02 21:07:38 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 21:07:38 --> Input Class Initialized
+INFO - 2026-04-02 21:07:38 --> Language Class Initialized
+INFO - 2026-04-02 21:07:38 --> Loader Class Initialized
+INFO - 2026-04-02 21:07:38 --> Helper loaded: url_helper
+INFO - 2026-04-02 21:07:38 --> Helper loaded: form_helper
+INFO - 2026-04-02 21:07:38 --> Helper loaded: security_helper
+INFO - 2026-04-02 21:07:38 --> Helper loaded: auth_helper
+INFO - 2026-04-02 21:07:38 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 21:07:38 --> Database Driver Class Initialized
+INFO - 2026-04-02 21:07:38 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 21:07:38 --> Form Validation Class Initialized
+INFO - 2026-04-02 21:07:38 --> Controller Class Initialized
+INFO - 2026-04-02 21:07:38 --> Model "User_model" initialized
+INFO - 2026-04-02 21:07:38 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 21:07:38 --> Model "Kebun_model" initialized
+INFO - 2026-04-02 21:07:38 --> Model "Kegiatan_model" initialized
+INFO - 2026-04-02 21:07:38 --> Model "Ai_config_model" initialized
+INFO - 2026-04-02 21:07:38 --> Model "Chat_history_model" initialized
+INFO - 2026-04-02 21:07:38 --> Model "Jurnal_model" initialized
+INFO - 2026-04-02 21:07:42 --> Final output sent to browser
+DEBUG - 2026-04-02 21:07:42 --> Total execution time: 3.8923
+INFO - 2026-04-02 21:07:52 --> Config Class Initialized
+INFO - 2026-04-02 21:07:52 --> Hooks Class Initialized
+DEBUG - 2026-04-02 21:07:52 --> UTF-8 Support Enabled
+INFO - 2026-04-02 21:07:52 --> Utf8 Class Initialized
+INFO - 2026-04-02 21:07:52 --> URI Class Initialized
+INFO - 2026-04-02 21:07:52 --> Router Class Initialized
+INFO - 2026-04-02 21:07:52 --> Output Class Initialized
+INFO - 2026-04-02 21:07:52 --> Security Class Initialized
+DEBUG - 2026-04-02 21:07:52 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 21:07:52 --> Input Class Initialized
+INFO - 2026-04-02 21:07:52 --> Language Class Initialized
+INFO - 2026-04-02 21:07:52 --> Loader Class Initialized
+INFO - 2026-04-02 21:07:52 --> Helper loaded: url_helper
+INFO - 2026-04-02 21:07:52 --> Helper loaded: form_helper
+INFO - 2026-04-02 21:07:52 --> Helper loaded: security_helper
+INFO - 2026-04-02 21:07:52 --> Helper loaded: auth_helper
+INFO - 2026-04-02 21:07:52 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 21:07:52 --> Database Driver Class Initialized
+INFO - 2026-04-02 21:07:52 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 21:07:52 --> Form Validation Class Initialized
+INFO - 2026-04-02 21:07:52 --> Controller Class Initialized
+INFO - 2026-04-02 21:07:52 --> Model "User_model" initialized
+INFO - 2026-04-02 21:07:52 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 21:07:52 --> Model "Kebun_model" initialized
+INFO - 2026-04-02 21:07:52 --> Model "Kegiatan_model" initialized
+INFO - 2026-04-02 21:07:52 --> Model "Ai_config_model" initialized
+INFO - 2026-04-02 21:07:52 --> Model "Chat_history_model" initialized
+INFO - 2026-04-02 21:07:52 --> Model "Jurnal_model" initialized
+INFO - 2026-04-02 21:07:55 --> Final output sent to browser
+DEBUG - 2026-04-02 21:07:55 --> Total execution time: 2.8837
+INFO - 2026-04-02 21:08:23 --> Config Class Initialized
+INFO - 2026-04-02 21:08:23 --> Hooks Class Initialized
+DEBUG - 2026-04-02 21:08:23 --> UTF-8 Support Enabled
+INFO - 2026-04-02 21:08:23 --> Utf8 Class Initialized
+INFO - 2026-04-02 21:08:23 --> URI Class Initialized
+INFO - 2026-04-02 21:08:23 --> Router Class Initialized
+INFO - 2026-04-02 21:08:23 --> Output Class Initialized
+INFO - 2026-04-02 21:08:23 --> Security Class Initialized
+DEBUG - 2026-04-02 21:08:23 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 21:08:23 --> Input Class Initialized
+INFO - 2026-04-02 21:08:23 --> Language Class Initialized
+INFO - 2026-04-02 21:08:23 --> Loader Class Initialized
+INFO - 2026-04-02 21:08:23 --> Helper loaded: url_helper
+INFO - 2026-04-02 21:08:23 --> Helper loaded: form_helper
+INFO - 2026-04-02 21:08:23 --> Helper loaded: security_helper
+INFO - 2026-04-02 21:08:23 --> Helper loaded: auth_helper
+INFO - 2026-04-02 21:08:23 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 21:08:23 --> Database Driver Class Initialized
+INFO - 2026-04-02 21:08:23 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 21:08:23 --> Form Validation Class Initialized
+INFO - 2026-04-02 21:08:23 --> Controller Class Initialized
+INFO - 2026-04-02 21:08:23 --> Model "User_model" initialized
+INFO - 2026-04-02 21:08:23 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 21:08:23 --> Model "Kebun_model" initialized
+INFO - 2026-04-02 21:08:23 --> Model "Kegiatan_model" initialized
+INFO - 2026-04-02 21:08:23 --> Model "Ai_config_model" initialized
+INFO - 2026-04-02 21:08:23 --> Model "Chat_history_model" initialized
+INFO - 2026-04-02 21:08:23 --> Model "Jurnal_model" initialized
+INFO - 2026-04-02 21:08:27 --> Final output sent to browser
+DEBUG - 2026-04-02 21:08:27 --> Total execution time: 3.8560
+INFO - 2026-04-02 21:10:52 --> Config Class Initialized
+INFO - 2026-04-02 21:10:52 --> Hooks Class Initialized
+DEBUG - 2026-04-02 21:10:52 --> UTF-8 Support Enabled
+INFO - 2026-04-02 21:10:52 --> Utf8 Class Initialized
+INFO - 2026-04-02 21:10:52 --> URI Class Initialized
+INFO - 2026-04-02 21:10:52 --> Router Class Initialized
+INFO - 2026-04-02 21:10:52 --> Output Class Initialized
+INFO - 2026-04-02 21:10:52 --> Security Class Initialized
+DEBUG - 2026-04-02 21:10:52 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 21:10:52 --> Input Class Initialized
+INFO - 2026-04-02 21:10:52 --> Language Class Initialized
+INFO - 2026-04-02 21:10:52 --> Loader Class Initialized
+INFO - 2026-04-02 21:10:52 --> Helper loaded: url_helper
+INFO - 2026-04-02 21:10:52 --> Helper loaded: form_helper
+INFO - 2026-04-02 21:10:52 --> Helper loaded: security_helper
+INFO - 2026-04-02 21:10:52 --> Helper loaded: auth_helper
+INFO - 2026-04-02 21:10:52 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 21:10:52 --> Database Driver Class Initialized
+INFO - 2026-04-02 21:10:52 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 21:10:52 --> Form Validation Class Initialized
+INFO - 2026-04-02 21:10:52 --> Controller Class Initialized
+INFO - 2026-04-02 21:10:52 --> Model "User_model" initialized
+INFO - 2026-04-02 21:10:52 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 21:10:52 --> Model "Kebun_model" initialized
+INFO - 2026-04-02 21:10:52 --> Model "Kegiatan_model" initialized
+INFO - 2026-04-02 21:10:52 --> Model "Ai_config_model" initialized
+INFO - 2026-04-02 21:10:52 --> Model "Chat_history_model" initialized
+INFO - 2026-04-02 21:10:52 --> Model "Jurnal_model" initialized
+INFO - 2026-04-02 21:10:56 --> Final output sent to browser
+DEBUG - 2026-04-02 21:10:56 --> Total execution time: 4.1938
+INFO - 2026-04-02 21:10:59 --> Config Class Initialized
+INFO - 2026-04-02 21:10:59 --> Hooks Class Initialized
+DEBUG - 2026-04-02 21:10:59 --> UTF-8 Support Enabled
+INFO - 2026-04-02 21:10:59 --> Utf8 Class Initialized
+INFO - 2026-04-02 21:10:59 --> URI Class Initialized
+INFO - 2026-04-02 21:10:59 --> Router Class Initialized
+INFO - 2026-04-02 21:10:59 --> Output Class Initialized
+INFO - 2026-04-02 21:10:59 --> Security Class Initialized
+DEBUG - 2026-04-02 21:10:59 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 21:10:59 --> Input Class Initialized
+INFO - 2026-04-02 21:10:59 --> Language Class Initialized
+INFO - 2026-04-02 21:10:59 --> Loader Class Initialized
+INFO - 2026-04-02 21:10:59 --> Helper loaded: url_helper
+INFO - 2026-04-02 21:10:59 --> Helper loaded: form_helper
+INFO - 2026-04-02 21:10:59 --> Helper loaded: security_helper
+INFO - 2026-04-02 21:10:59 --> Helper loaded: auth_helper
+INFO - 2026-04-02 21:10:59 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 21:10:59 --> Database Driver Class Initialized
+INFO - 2026-04-02 21:10:59 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 21:10:59 --> Form Validation Class Initialized
+INFO - 2026-04-02 21:10:59 --> Controller Class Initialized
+INFO - 2026-04-02 21:10:59 --> Model "User_model" initialized
+INFO - 2026-04-02 21:10:59 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 21:10:59 --> Model "Kebun_model" initialized
+INFO - 2026-04-02 21:10:59 --> Model "Kegiatan_model" initialized
+INFO - 2026-04-02 21:10:59 --> Model "Ai_config_model" initialized
+INFO - 2026-04-02 21:10:59 --> Model "Chat_history_model" initialized
+INFO - 2026-04-02 21:10:59 --> Model "Jurnal_model" initialized
+INFO - 2026-04-02 21:11:02 --> Final output sent to browser
+DEBUG - 2026-04-02 21:11:02 --> Total execution time: 2.9695
+INFO - 2026-04-02 21:11:06 --> Config Class Initialized
+INFO - 2026-04-02 21:11:06 --> Hooks Class Initialized
+DEBUG - 2026-04-02 21:11:06 --> UTF-8 Support Enabled
+INFO - 2026-04-02 21:11:06 --> Utf8 Class Initialized
+INFO - 2026-04-02 21:11:06 --> URI Class Initialized
+INFO - 2026-04-02 21:11:06 --> Router Class Initialized
+INFO - 2026-04-02 21:11:06 --> Output Class Initialized
+INFO - 2026-04-02 21:11:06 --> Security Class Initialized
+DEBUG - 2026-04-02 21:11:06 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 21:11:06 --> Input Class Initialized
+INFO - 2026-04-02 21:11:06 --> Language Class Initialized
+INFO - 2026-04-02 21:11:06 --> Loader Class Initialized
+INFO - 2026-04-02 21:11:06 --> Helper loaded: url_helper
+INFO - 2026-04-02 21:11:06 --> Helper loaded: form_helper
+INFO - 2026-04-02 21:11:06 --> Helper loaded: security_helper
+INFO - 2026-04-02 21:11:06 --> Helper loaded: auth_helper
+INFO - 2026-04-02 21:11:06 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 21:11:06 --> Database Driver Class Initialized
+INFO - 2026-04-02 21:11:06 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 21:11:06 --> Form Validation Class Initialized
+INFO - 2026-04-02 21:11:06 --> Controller Class Initialized
+INFO - 2026-04-02 21:11:06 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 21:11:06 --> File loaded: D:\laragon\www\kebun\application\views\templates/header.php
+INFO - 2026-04-02 21:11:06 --> File loaded: D:\laragon\www\kebun\application\views\pegawai/index.php
+INFO - 2026-04-02 21:11:06 --> File loaded: D:\laragon\www\kebun\application\views\templates/footer.php
+INFO - 2026-04-02 21:11:06 --> Final output sent to browser
+DEBUG - 2026-04-02 21:11:06 --> Total execution time: 0.0855
+INFO - 2026-04-02 21:11:29 --> Config Class Initialized
+INFO - 2026-04-02 21:11:29 --> Hooks Class Initialized
+DEBUG - 2026-04-02 21:11:29 --> UTF-8 Support Enabled
+INFO - 2026-04-02 21:11:29 --> Utf8 Class Initialized
+INFO - 2026-04-02 21:11:29 --> URI Class Initialized
+INFO - 2026-04-02 21:11:29 --> Router Class Initialized
+INFO - 2026-04-02 21:11:29 --> Output Class Initialized
+INFO - 2026-04-02 21:11:29 --> Security Class Initialized
+DEBUG - 2026-04-02 21:11:29 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 21:11:29 --> Input Class Initialized
+INFO - 2026-04-02 21:11:29 --> Language Class Initialized
+INFO - 2026-04-02 21:11:29 --> Loader Class Initialized
+INFO - 2026-04-02 21:11:29 --> Helper loaded: url_helper
+INFO - 2026-04-02 21:11:29 --> Helper loaded: form_helper
+INFO - 2026-04-02 21:11:29 --> Helper loaded: security_helper
+INFO - 2026-04-02 21:11:29 --> Helper loaded: auth_helper
+INFO - 2026-04-02 21:11:29 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 21:11:29 --> Database Driver Class Initialized
+INFO - 2026-04-02 21:11:29 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 21:11:29 --> Form Validation Class Initialized
+INFO - 2026-04-02 21:11:29 --> Controller Class Initialized
+INFO - 2026-04-02 21:11:29 --> Model "User_model" initialized
+INFO - 2026-04-02 21:11:29 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 21:11:29 --> Model "Kebun_model" initialized
+INFO - 2026-04-02 21:11:29 --> Model "Kegiatan_model" initialized
+INFO - 2026-04-02 21:11:29 --> Model "Ai_config_model" initialized
+INFO - 2026-04-02 21:11:29 --> Model "Chat_history_model" initialized
+INFO - 2026-04-02 21:11:29 --> Model "Jurnal_model" initialized
+INFO - 2026-04-02 21:11:29 --> File loaded: D:\laragon\www\kebun\application\views\templates/header.php
+INFO - 2026-04-02 21:11:29 --> File loaded: D:\laragon\www\kebun\application\views\chat/index.php
+INFO - 2026-04-02 21:11:29 --> File loaded: D:\laragon\www\kebun\application\views\templates/footer.php
+INFO - 2026-04-02 21:11:29 --> Final output sent to browser
+DEBUG - 2026-04-02 21:11:29 --> Total execution time: 0.1001
+INFO - 2026-04-02 21:12:04 --> Config Class Initialized
+INFO - 2026-04-02 21:12:04 --> Hooks Class Initialized
+DEBUG - 2026-04-02 21:12:04 --> UTF-8 Support Enabled
+INFO - 2026-04-02 21:12:04 --> Utf8 Class Initialized
+INFO - 2026-04-02 21:12:04 --> URI Class Initialized
+INFO - 2026-04-02 21:12:04 --> Router Class Initialized
+INFO - 2026-04-02 21:12:04 --> Output Class Initialized
+INFO - 2026-04-02 21:12:04 --> Security Class Initialized
+DEBUG - 2026-04-02 21:12:04 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 21:12:04 --> Input Class Initialized
+INFO - 2026-04-02 21:12:04 --> Language Class Initialized
+INFO - 2026-04-02 21:12:04 --> Loader Class Initialized
+INFO - 2026-04-02 21:12:04 --> Helper loaded: url_helper
+INFO - 2026-04-02 21:12:04 --> Helper loaded: form_helper
+INFO - 2026-04-02 21:12:04 --> Helper loaded: security_helper
+INFO - 2026-04-02 21:12:04 --> Helper loaded: auth_helper
+INFO - 2026-04-02 21:12:04 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 21:12:04 --> Database Driver Class Initialized
+INFO - 2026-04-02 21:12:04 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 21:12:04 --> Form Validation Class Initialized
+INFO - 2026-04-02 21:12:04 --> Controller Class Initialized
+INFO - 2026-04-02 21:12:04 --> Model "User_model" initialized
+INFO - 2026-04-02 21:12:04 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 21:12:04 --> Model "Kebun_model" initialized
+INFO - 2026-04-02 21:12:04 --> Model "Kegiatan_model" initialized
+INFO - 2026-04-02 21:12:04 --> Model "Ai_config_model" initialized
+INFO - 2026-04-02 21:12:04 --> Model "Chat_history_model" initialized
+INFO - 2026-04-02 21:12:04 --> Model "Jurnal_model" initialized
+INFO - 2026-04-02 21:12:07 --> Final output sent to browser
+DEBUG - 2026-04-02 21:12:07 --> Total execution time: 3.0686
+INFO - 2026-04-02 21:12:14 --> Config Class Initialized
+INFO - 2026-04-02 21:12:14 --> Hooks Class Initialized
+DEBUG - 2026-04-02 21:12:14 --> UTF-8 Support Enabled
+INFO - 2026-04-02 21:12:14 --> Utf8 Class Initialized
+INFO - 2026-04-02 21:12:14 --> URI Class Initialized
+INFO - 2026-04-02 21:12:14 --> Router Class Initialized
+INFO - 2026-04-02 21:12:14 --> Output Class Initialized
+INFO - 2026-04-02 21:12:14 --> Security Class Initialized
+DEBUG - 2026-04-02 21:12:14 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 21:12:14 --> Input Class Initialized
+INFO - 2026-04-02 21:12:14 --> Language Class Initialized
+INFO - 2026-04-02 21:12:14 --> Loader Class Initialized
+INFO - 2026-04-02 21:12:14 --> Helper loaded: url_helper
+INFO - 2026-04-02 21:12:14 --> Helper loaded: form_helper
+INFO - 2026-04-02 21:12:14 --> Helper loaded: security_helper
+INFO - 2026-04-02 21:12:14 --> Helper loaded: auth_helper
+INFO - 2026-04-02 21:12:14 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 21:12:14 --> Database Driver Class Initialized
+INFO - 2026-04-02 21:12:14 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 21:12:14 --> Form Validation Class Initialized
+INFO - 2026-04-02 21:12:14 --> Controller Class Initialized
+INFO - 2026-04-02 21:12:14 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 21:12:14 --> File loaded: D:\laragon\www\kebun\application\views\templates/header.php
+INFO - 2026-04-02 21:12:14 --> File loaded: D:\laragon\www\kebun\application\views\pegawai/index.php
+INFO - 2026-04-02 21:12:14 --> File loaded: D:\laragon\www\kebun\application\views\templates/footer.php
+INFO - 2026-04-02 21:12:14 --> Final output sent to browser
+DEBUG - 2026-04-02 21:12:14 --> Total execution time: 0.0849
+INFO - 2026-04-02 21:12:24 --> Config Class Initialized
+INFO - 2026-04-02 21:12:24 --> Hooks Class Initialized
+DEBUG - 2026-04-02 21:12:24 --> UTF-8 Support Enabled
+INFO - 2026-04-02 21:12:24 --> Utf8 Class Initialized
+INFO - 2026-04-02 21:12:24 --> URI Class Initialized
+INFO - 2026-04-02 21:12:24 --> Router Class Initialized
+INFO - 2026-04-02 21:12:24 --> Output Class Initialized
+INFO - 2026-04-02 21:12:24 --> Security Class Initialized
+DEBUG - 2026-04-02 21:12:24 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 21:12:24 --> Input Class Initialized
+INFO - 2026-04-02 21:12:24 --> Language Class Initialized
+INFO - 2026-04-02 21:12:24 --> Loader Class Initialized
+INFO - 2026-04-02 21:12:24 --> Helper loaded: url_helper
+INFO - 2026-04-02 21:12:24 --> Helper loaded: form_helper
+INFO - 2026-04-02 21:12:24 --> Helper loaded: security_helper
+INFO - 2026-04-02 21:12:24 --> Helper loaded: auth_helper
+INFO - 2026-04-02 21:12:24 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 21:12:24 --> Database Driver Class Initialized
+INFO - 2026-04-02 21:12:24 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 21:12:24 --> Form Validation Class Initialized
+INFO - 2026-04-02 21:12:24 --> Controller Class Initialized
+INFO - 2026-04-02 21:12:24 --> Model "User_model" initialized
+INFO - 2026-04-02 21:12:24 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 21:12:24 --> Model "Kebun_model" initialized
+INFO - 2026-04-02 21:12:24 --> Model "Kegiatan_model" initialized
+INFO - 2026-04-02 21:12:24 --> Model "Ai_config_model" initialized
+INFO - 2026-04-02 21:12:24 --> Model "Chat_history_model" initialized
+INFO - 2026-04-02 21:12:24 --> Model "Jurnal_model" initialized
+INFO - 2026-04-02 21:12:24 --> File loaded: D:\laragon\www\kebun\application\views\templates/header.php
+INFO - 2026-04-02 21:12:24 --> File loaded: D:\laragon\www\kebun\application\views\chat/index.php
+INFO - 2026-04-02 21:12:24 --> File loaded: D:\laragon\www\kebun\application\views\templates/footer.php
+INFO - 2026-04-02 21:12:24 --> Final output sent to browser
+DEBUG - 2026-04-02 21:12:24 --> Total execution time: 0.0962
+INFO - 2026-04-02 21:13:49 --> Config Class Initialized
+INFO - 2026-04-02 21:13:49 --> Hooks Class Initialized
+DEBUG - 2026-04-02 21:13:49 --> UTF-8 Support Enabled
+INFO - 2026-04-02 21:13:49 --> Utf8 Class Initialized
+INFO - 2026-04-02 21:13:49 --> URI Class Initialized
+INFO - 2026-04-02 21:13:49 --> Router Class Initialized
+INFO - 2026-04-02 21:13:49 --> Output Class Initialized
+INFO - 2026-04-02 21:13:49 --> Security Class Initialized
+DEBUG - 2026-04-02 21:13:49 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 21:13:49 --> Input Class Initialized
+INFO - 2026-04-02 21:13:49 --> Language Class Initialized
+INFO - 2026-04-02 21:13:49 --> Loader Class Initialized
+INFO - 2026-04-02 21:13:49 --> Helper loaded: url_helper
+INFO - 2026-04-02 21:13:49 --> Helper loaded: form_helper
+INFO - 2026-04-02 21:13:49 --> Helper loaded: security_helper
+INFO - 2026-04-02 21:13:49 --> Helper loaded: auth_helper
+INFO - 2026-04-02 21:13:49 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 21:13:49 --> Database Driver Class Initialized
+INFO - 2026-04-02 21:13:49 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 21:13:49 --> Form Validation Class Initialized
+INFO - 2026-04-02 21:13:49 --> Controller Class Initialized
+INFO - 2026-04-02 21:13:49 --> Model "User_model" initialized
+INFO - 2026-04-02 21:13:49 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 21:13:49 --> Model "Kebun_model" initialized
+INFO - 2026-04-02 21:13:49 --> Model "Kegiatan_model" initialized
+INFO - 2026-04-02 21:13:49 --> Model "Ai_config_model" initialized
+INFO - 2026-04-02 21:13:50 --> Model "Chat_history_model" initialized
+INFO - 2026-04-02 21:13:50 --> Model "Jurnal_model" initialized
+INFO - 2026-04-02 21:13:54 --> Final output sent to browser
+DEBUG - 2026-04-02 21:13:54 --> Total execution time: 4.6879
+INFO - 2026-04-02 21:13:58 --> Config Class Initialized
+INFO - 2026-04-02 21:13:58 --> Hooks Class Initialized
+DEBUG - 2026-04-02 21:13:58 --> UTF-8 Support Enabled
+INFO - 2026-04-02 21:13:58 --> Utf8 Class Initialized
+INFO - 2026-04-02 21:13:58 --> URI Class Initialized
+INFO - 2026-04-02 21:13:58 --> Router Class Initialized
+INFO - 2026-04-02 21:13:58 --> Output Class Initialized
+INFO - 2026-04-02 21:13:58 --> Security Class Initialized
+DEBUG - 2026-04-02 21:13:58 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 21:13:58 --> Input Class Initialized
+INFO - 2026-04-02 21:13:58 --> Language Class Initialized
+INFO - 2026-04-02 21:13:58 --> Loader Class Initialized
+INFO - 2026-04-02 21:13:58 --> Helper loaded: url_helper
+INFO - 2026-04-02 21:13:58 --> Helper loaded: form_helper
+INFO - 2026-04-02 21:13:58 --> Helper loaded: security_helper
+INFO - 2026-04-02 21:13:58 --> Helper loaded: auth_helper
+INFO - 2026-04-02 21:13:58 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 21:13:58 --> Database Driver Class Initialized
+INFO - 2026-04-02 21:13:58 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 21:13:58 --> Form Validation Class Initialized
+INFO - 2026-04-02 21:13:58 --> Controller Class Initialized
+INFO - 2026-04-02 21:13:58 --> Model "User_model" initialized
+INFO - 2026-04-02 21:13:58 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 21:13:58 --> Model "Kebun_model" initialized
+INFO - 2026-04-02 21:13:58 --> Model "Kegiatan_model" initialized
+INFO - 2026-04-02 21:13:58 --> Model "Ai_config_model" initialized
+INFO - 2026-04-02 21:13:58 --> Model "Chat_history_model" initialized
+INFO - 2026-04-02 21:13:58 --> Model "Jurnal_model" initialized
+INFO - 2026-04-02 21:14:00 --> Final output sent to browser
+DEBUG - 2026-04-02 21:14:00 --> Total execution time: 2.5093
+INFO - 2026-04-02 21:14:03 --> Config Class Initialized
+INFO - 2026-04-02 21:14:03 --> Hooks Class Initialized
+DEBUG - 2026-04-02 21:14:03 --> UTF-8 Support Enabled
+INFO - 2026-04-02 21:14:03 --> Utf8 Class Initialized
+INFO - 2026-04-02 21:14:03 --> URI Class Initialized
+INFO - 2026-04-02 21:14:03 --> Router Class Initialized
+INFO - 2026-04-02 21:14:03 --> Output Class Initialized
+INFO - 2026-04-02 21:14:03 --> Security Class Initialized
+DEBUG - 2026-04-02 21:14:03 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 21:14:03 --> Input Class Initialized
+INFO - 2026-04-02 21:14:03 --> Language Class Initialized
+INFO - 2026-04-02 21:14:03 --> Loader Class Initialized
+INFO - 2026-04-02 21:14:03 --> Helper loaded: url_helper
+INFO - 2026-04-02 21:14:03 --> Helper loaded: form_helper
+INFO - 2026-04-02 21:14:03 --> Helper loaded: security_helper
+INFO - 2026-04-02 21:14:03 --> Helper loaded: auth_helper
+INFO - 2026-04-02 21:14:03 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 21:14:03 --> Database Driver Class Initialized
+INFO - 2026-04-02 21:14:03 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 21:14:03 --> Form Validation Class Initialized
+INFO - 2026-04-02 21:14:03 --> Controller Class Initialized
+INFO - 2026-04-02 21:14:03 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 21:14:03 --> File loaded: D:\laragon\www\kebun\application\views\templates/header.php
+INFO - 2026-04-02 21:14:03 --> File loaded: D:\laragon\www\kebun\application\views\pegawai/index.php
+INFO - 2026-04-02 21:14:03 --> File loaded: D:\laragon\www\kebun\application\views\templates/footer.php
+INFO - 2026-04-02 21:14:03 --> Final output sent to browser
+DEBUG - 2026-04-02 21:14:03 --> Total execution time: 0.0806
+INFO - 2026-04-02 21:14:12 --> Config Class Initialized
+INFO - 2026-04-02 21:14:12 --> Hooks Class Initialized
+DEBUG - 2026-04-02 21:14:12 --> UTF-8 Support Enabled
+INFO - 2026-04-02 21:14:12 --> Utf8 Class Initialized
+INFO - 2026-04-02 21:14:12 --> URI Class Initialized
+INFO - 2026-04-02 21:14:12 --> Router Class Initialized
+INFO - 2026-04-02 21:14:12 --> Output Class Initialized
+INFO - 2026-04-02 21:14:12 --> Security Class Initialized
+DEBUG - 2026-04-02 21:14:12 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 21:14:12 --> Input Class Initialized
+INFO - 2026-04-02 21:14:12 --> Language Class Initialized
+INFO - 2026-04-02 21:14:12 --> Loader Class Initialized
+INFO - 2026-04-02 21:14:12 --> Helper loaded: url_helper
+INFO - 2026-04-02 21:14:12 --> Helper loaded: form_helper
+INFO - 2026-04-02 21:14:12 --> Helper loaded: security_helper
+INFO - 2026-04-02 21:14:12 --> Helper loaded: auth_helper
+INFO - 2026-04-02 21:14:12 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 21:14:12 --> Database Driver Class Initialized
+INFO - 2026-04-02 21:14:12 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 21:14:12 --> Form Validation Class Initialized
+INFO - 2026-04-02 21:14:12 --> Controller Class Initialized
+INFO - 2026-04-02 21:14:12 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 21:14:12 --> File loaded: D:\laragon\www\kebun\application\views\templates/header.php
+INFO - 2026-04-02 21:14:12 --> File loaded: D:\laragon\www\kebun\application\views\pegawai/index.php
+INFO - 2026-04-02 21:14:12 --> File loaded: D:\laragon\www\kebun\application\views\templates/footer.php
+INFO - 2026-04-02 21:14:12 --> Final output sent to browser
+DEBUG - 2026-04-02 21:14:12 --> Total execution time: 0.1004
+INFO - 2026-04-02 21:14:30 --> Config Class Initialized
+INFO - 2026-04-02 21:14:30 --> Hooks Class Initialized
+DEBUG - 2026-04-02 21:14:30 --> UTF-8 Support Enabled
+INFO - 2026-04-02 21:14:30 --> Utf8 Class Initialized
+INFO - 2026-04-02 21:14:30 --> URI Class Initialized
+INFO - 2026-04-02 21:14:30 --> Router Class Initialized
+INFO - 2026-04-02 21:14:30 --> Output Class Initialized
+INFO - 2026-04-02 21:14:30 --> Security Class Initialized
+DEBUG - 2026-04-02 21:14:30 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 21:14:30 --> Input Class Initialized
+INFO - 2026-04-02 21:14:30 --> Language Class Initialized
+INFO - 2026-04-02 21:14:30 --> Loader Class Initialized
+INFO - 2026-04-02 21:14:30 --> Helper loaded: url_helper
+INFO - 2026-04-02 21:14:30 --> Helper loaded: form_helper
+INFO - 2026-04-02 21:14:30 --> Helper loaded: security_helper
+INFO - 2026-04-02 21:14:30 --> Helper loaded: auth_helper
+INFO - 2026-04-02 21:14:30 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 21:14:30 --> Database Driver Class Initialized
+INFO - 2026-04-02 21:14:30 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 21:14:30 --> Form Validation Class Initialized
+INFO - 2026-04-02 21:14:30 --> Controller Class Initialized
+INFO - 2026-04-02 21:14:30 --> Model "Role_model" initialized
+INFO - 2026-04-02 21:14:30 --> File loaded: D:\laragon\www\kebun\application\views\templates/header.php
+INFO - 2026-04-02 21:14:30 --> File loaded: D:\laragon\www\kebun\application\views\role/index.php
+INFO - 2026-04-02 21:14:30 --> File loaded: D:\laragon\www\kebun\application\views\templates/footer.php
+INFO - 2026-04-02 21:14:30 --> Final output sent to browser
+DEBUG - 2026-04-02 21:14:30 --> Total execution time: 0.1298
+INFO - 2026-04-02 21:14:33 --> Config Class Initialized
+INFO - 2026-04-02 21:14:33 --> Hooks Class Initialized
+DEBUG - 2026-04-02 21:14:33 --> UTF-8 Support Enabled
+INFO - 2026-04-02 21:14:33 --> Utf8 Class Initialized
+INFO - 2026-04-02 21:14:33 --> URI Class Initialized
+INFO - 2026-04-02 21:14:33 --> Router Class Initialized
+INFO - 2026-04-02 21:14:33 --> Output Class Initialized
+INFO - 2026-04-02 21:14:33 --> Security Class Initialized
+DEBUG - 2026-04-02 21:14:33 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 21:14:33 --> Input Class Initialized
+INFO - 2026-04-02 21:14:33 --> Language Class Initialized
+INFO - 2026-04-02 21:14:33 --> Loader Class Initialized
+INFO - 2026-04-02 21:14:33 --> Helper loaded: url_helper
+INFO - 2026-04-02 21:14:33 --> Helper loaded: form_helper
+INFO - 2026-04-02 21:14:33 --> Helper loaded: security_helper
+INFO - 2026-04-02 21:14:33 --> Helper loaded: auth_helper
+INFO - 2026-04-02 21:14:33 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 21:14:33 --> Database Driver Class Initialized
+INFO - 2026-04-02 21:14:33 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 21:14:33 --> Form Validation Class Initialized
+INFO - 2026-04-02 21:14:33 --> Controller Class Initialized
+INFO - 2026-04-02 21:14:33 --> File loaded: D:\laragon\www\kebun\application\views\templates/header.php
+INFO - 2026-04-02 21:14:33 --> File loaded: D:\laragon\www\kebun\application\views\api_docs/index.php
+INFO - 2026-04-02 21:14:33 --> File loaded: D:\laragon\www\kebun\application\views\templates/footer.php
+INFO - 2026-04-02 21:14:33 --> Final output sent to browser
+DEBUG - 2026-04-02 21:14:33 --> Total execution time: 0.0750
+INFO - 2026-04-02 21:14:35 --> Config Class Initialized
+INFO - 2026-04-02 21:14:35 --> Hooks Class Initialized
+DEBUG - 2026-04-02 21:14:35 --> UTF-8 Support Enabled
+INFO - 2026-04-02 21:14:35 --> Utf8 Class Initialized
+INFO - 2026-04-02 21:14:35 --> URI Class Initialized
+INFO - 2026-04-02 21:14:35 --> Router Class Initialized
+INFO - 2026-04-02 21:14:35 --> Output Class Initialized
+INFO - 2026-04-02 21:14:35 --> Security Class Initialized
+DEBUG - 2026-04-02 21:14:35 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-02 21:14:35 --> Input Class Initialized
+INFO - 2026-04-02 21:14:35 --> Language Class Initialized
+INFO - 2026-04-02 21:14:35 --> Loader Class Initialized
+INFO - 2026-04-02 21:14:35 --> Helper loaded: url_helper
+INFO - 2026-04-02 21:14:35 --> Helper loaded: form_helper
+INFO - 2026-04-02 21:14:35 --> Helper loaded: security_helper
+INFO - 2026-04-02 21:14:35 --> Helper loaded: auth_helper
+INFO - 2026-04-02 21:14:35 --> Helper loaded: cookie_helper
+INFO - 2026-04-02 21:14:35 --> Database Driver Class Initialized
+INFO - 2026-04-02 21:14:35 --> Session: Class initialized using 'files' driver.
+INFO - 2026-04-02 21:14:35 --> Form Validation Class Initialized
+INFO - 2026-04-02 21:14:35 --> Controller Class Initialized
+INFO - 2026-04-02 21:14:35 --> Model "Jurnal_model" initialized
+INFO - 2026-04-02 21:14:35 --> Model "Pegawai_model" initialized
+INFO - 2026-04-02 21:14:35 --> Model "Kebun_model" initialized
+INFO - 2026-04-02 21:14:35 --> Model "Kegiatan_model" initialized
+INFO - 2026-04-02 21:14:35 --> File loaded: D:\laragon\www\kebun\application\views\templates/header.php
+INFO - 2026-04-02 21:14:35 --> File loaded: D:\laragon\www\kebun\application\views\jurnal/index.php
+INFO - 2026-04-02 21:14:35 --> File loaded: D:\laragon\www\kebun\application\views\templates/footer.php
+INFO - 2026-04-02 21:14:35 --> Final output sent to browser
+DEBUG - 2026-04-02 21:14:35 --> Total execution time: 0.0997

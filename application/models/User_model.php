@@ -32,8 +32,11 @@ class User_model extends CI_Model {
 
     public function get_by_id($id)
     {
-        $this->db->where('id_user', $id);
-        return $this->db->get($this->table)->row();
+        $this->db->select('u.*, r.slug as role_slug, r.name_role');
+        $this->db->from($this->table . ' u');
+        $this->db->join('roles r', 'r.id_role = u.id_role');
+        $this->db->where('u.id_user', $id);
+        return $this->db->get()->row();
     }
 
     public function get_assigned_kebun($id_user)
@@ -58,9 +61,12 @@ class User_model extends CI_Model {
 
     public function find_by_token($id_user, $token)
     {
-        $this->db->where('id_user', $id_user);
-        $this->db->where('remember_token', $token);
-        return $this->db->get($this->table)->row();
+        $this->db->select('u.*, r.slug as role_slug, r.name_role');
+        $this->db->from($this->table . ' u');
+        $this->db->join('roles r', 'r.id_role = u.id_role');
+        $this->db->where('u.id_user', $id_user);
+        $this->db->where('u.remember_token', $token);
+        return $this->db->get()->row();
     }
 
     public function get_by_telegram_id($telegram_id)
@@ -78,6 +84,26 @@ class User_model extends CI_Model {
         $this->db->from($this->table . ' u');
         $this->db->join('roles r', 'r.id_role = u.id_role');
         $this->db->where('u.telegram_username', $telegram_username);
+        return $this->db->get()->row();
+    }
+
+    public function get_by_whatsapp_number($whatsapp_number)
+    {
+        $normalized = preg_replace('/[^0-9]/', '', (string) $whatsapp_number);
+        if ($normalized === '') {
+            return null;
+        }
+
+        if (!$this->db->table_exists($this->table) || !$this->db->table_exists('roles')) {
+            return null;
+        }
+
+        $this->db->select('u.*, r.slug as role_slug, r.name_role');
+        $this->db->from($this->table . ' u');
+        $this->db->join('roles r', 'r.id_role = u.id_role');
+        $this->db->where('u.status', 'Aktif');
+        $this->db->where("REPLACE(REPLACE(REPLACE(REPLACE(u.whatsapp_number, '+', ''), '-', ''), ' ', ''), '.', '') =", $normalized, false);
+
         return $this->db->get()->row();
     }
 

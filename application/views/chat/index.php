@@ -8,7 +8,7 @@
           <i class="bi bi-stars"></i>
         </div>
         <div class="ts-contact-info">
-          <div class="fw-semibold small">Smart Jurnal</div>
+          <div class="fw-semibold small">Endel</div>
           <div class="text-muted" style="font-size:0.7rem">Online</div>
         </div>
       </div>
@@ -28,7 +28,7 @@
           <i class="bi bi-stars"></i>
         </div>
         <div>
-          <div class="fw-bold">Smart Jurnal AI</div>
+          <div class="fw-bold">Endel</div>
           <div class="text-success small" style="font-size:0.7rem"><i class="bi bi-circle-fill me-1" style="font-size:0.5rem"></i> Siap Melayani</div>
         </div>
       </div>
@@ -37,7 +37,7 @@
     <!-- Messages -->
     <div class="ts-chat-messages" id="chatMessages">
       <div class="ts-msg-ai">
-        Halo! Saya **Smart Jurnal AI**. <br>
+        Halo! Saya **Endel**. <br>
         Sebutkan siapa yang bekerja, di kebun mana, dan apa kegiatannya hari ini. Saya akan bantu mencatatkan jurnalnya!
       </div>
       

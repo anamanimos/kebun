@@ -174,10 +174,17 @@ $(document).ready(function() {
             success: function(res) {
                 if (res.status === 'success') {
                     btn.removeClass('btn-ts-primary').addClass('btn-success').html('<i class="bi bi-check-all"></i> Berhasil Disimpan!');
-                    const confirmMsg = "Laporan sudah saya catatkan ke Jurnal Harian. Ada lagi yang bisa saya bantu?";
+                    const confirmMsg = res.display_message || "Laporan sudah saya catatkan ke Jurnal Harian. Ada lagi yang bisa saya bantu?";
                     appendAiMessage(confirmMsg);
                     // Simpan pesan konfirmasi ke history agar tidak hilang saat reload
-                    $.post(BASE_URL + 'chat/save_local', { role: 'assistant', content: confirmMsg });
+                    $.post(BASE_URL + 'chat/save_local', {
+                        role: 'assistant',
+                        content: res.history_content || JSON.stringify({
+                            type: 'chat',
+                            text: confirmMsg,
+                            meta: { report_state: 'saved' }
+                        })
+                    });
                 } else {
                     alert('Gagal menyimpan: ' + res.message);
                     btn.prop('disabled', false).text('Simpan ke Jurnal Harian');

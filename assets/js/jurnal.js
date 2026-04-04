@@ -490,6 +490,7 @@ document.addEventListener('DOMContentLoaded', function () {
       case 'selesai': el = tr.querySelector('[name="jam_selesai"]'); break;
       case 'gaji': el = tr.querySelector('[name="gaji"]'); break;
       case 'bonus': el = tr.querySelector('[name="bonus"]'); break;
+      case 'keterangan': el = tr.querySelector('[name="keterangan"]'); break;
       case 'total': return tr.querySelector('.ts-cell-total')?.textContent.trim() || '';
       case 'status': el = tr.querySelector('[name="status_pembayaran"]'); break;
     }

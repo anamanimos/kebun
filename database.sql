@@ -109,3 +109,43 @@ INSERT INTO users (username, password, full_name, role) VALUES
 INSERT INTO user_kebun (id_user, id_kebun) VALUES (2, 1);
 -- Assign investor_pjt (id: 3) ke Blok B (id: 2)
 INSERT INTO user_kebun (id_user, id_kebun) VALUES (3, 2);
+
+-- Tabel Pengingat WhatsApp Harian
+CREATE TABLE IF NOT EXISTS whatsapp_reminder_settings (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    dispatch_token VARCHAR(64) NULL,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+CREATE TABLE IF NOT EXISTS whatsapp_reminder_schedules (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(150) NOT NULL,
+    is_enabled TINYINT(1) NOT NULL DEFAULT 1,
+    send_time CHAR(5) NOT NULL DEFAULT '16:00',
+    prompt_text TEXT NULL,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+CREATE TABLE IF NOT EXISTS whatsapp_reminder_schedule_recipients (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    schedule_id INT UNSIGNED NOT NULL,
+    user_id INT UNSIGNED NOT NULL,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    UNIQUE KEY uq_whatsapp_schedule_recipient (schedule_id, user_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+CREATE TABLE IF NOT EXISTS whatsapp_reminder_schedule_logs (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    schedule_id INT UNSIGNED NOT NULL,
+    scheduled_date DATE NOT NULL,
+    user_id INT UNSIGNED NOT NULL,
+    status VARCHAR(20) NOT NULL DEFAULT 'pending',
+    message_text MEDIUMTEXT NULL,
+    error_message TEXT NULL,
+    dispatched_at DATETIME NULL,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    UNIQUE KEY uq_whatsapp_schedule_log (schedule_id, scheduled_date, user_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
